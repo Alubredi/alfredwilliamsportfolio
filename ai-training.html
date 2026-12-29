@@ -46,7 +46,7 @@
       transform: translateY(-2px);
     }
     .roi-box {
-      background: linear-gradient(135deg, rgba(229, 46, 46, 0.08) 0%, rgba(10, 10, 10, 0.4) 100%);
+      background: linear-gradient(135deg, rgba(0, 88, 64, 0.08) 0%, rgba(10, 10, 10, 0.4) 100%);
       border: 1px solid var(--accent-red);
       border-radius: 12px;
       padding: 36px;
@@ -71,7 +71,7 @@
     .pricing-card-corporate.featured {
       border-color: var(--accent-red);
       background-color: var(--bg-surface-elevated);
-      box-shadow: 0 12px 36px rgba(229, 46, 46, 0.12);
+      box-shadow: 0 12px 36px rgba(0, 88, 64, 0.12);
     }
     .feature-list {
       list-style: none;
@@ -85,7 +85,7 @@
       display: flex;
       align-items: flex-start;
       gap: 10px;
-      font-size: 0.92rem;
+      font-size: 1.02rem;
       line-height: 1.5;
       color: var(--ink-primary);
     }
@@ -167,7 +167,7 @@
     .interactive-deck-teaser:hover {
       border-color: var(--accent-red);
       transform: translateY(-4px);
-      box-shadow: 0 16px 40px rgba(229, 46, 46, 0.15);
+      box-shadow: 0 16px 40px rgba(0, 88, 64, 0.15);
     }
   </style>
 </head>
@@ -181,125 +181,167 @@
   </div>
 
   <div class="scroll-progress-bar" id="progressBar"></div>
-  <div class="cursor-dot"></div>
-  <div class="cursor-ring"></div>
-
   <!-- Global Header -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="index.html" class="brandmark">
-        <span class="status-dot" title="Available for corporate bookings"></span>
-        <span>Alfred <strong>E. Williams</strong></span>
+  <header class="site-header atlas-nav">
+    <div class="atlas-nav-bar">
+      <a href="index.html" class="nb-brand-circle" aria-label="Alfred E. Williams — Home">
+        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M10 34L17.5 14L24 27L30.5 14L38 34" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="24" cy="12" r="2.8" fill="#E7FF25"/>
+        </svg>
       </a>
-
-      <!-- Primary Navigation -->
-      <nav aria-label="Primary Navigation">
-        <ul class="nav-menu">
-          <li><a href="index.html" class="nav-link">Home</a></li>
-          <li><a href="works.html" class="nav-link">Works</a></li>
-          <li><a href="brands.html" class="nav-link">Brands &amp; Social</a></li>
-          <li class="nav-item-dropdown">
-            <a href="about.html" class="nav-link nav-link-dropdown" aria-expanded="false" aria-haspopup="true">
-              <span>About</span>
-              <svg class="dropdown-arrow" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
-            </a>
-            <div class="nav-dropdown-menu" role="menu">
-              <a href="about.html" class="nav-dropdown-item" role="menuitem">
-                <span class="dropdown-item-title">About Me</span>
-                <span class="dropdown-item-desc">Track record, speaking &amp; research</span>
+      <span class="nb-neck" aria-hidden="true"></span>
+      <div class="nb-nav-pill">
+        <nav aria-label="Primary Navigation">
+          <ul class="nav-menu">
+            <li><a href="index.html" class="nav-link"><svg class="nav-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"/></svg><span>Home</span></a></li>
+            <li><a href="works.html" class="nav-link"><svg class="nav-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>Works</span></a></li>
+            <li class="nav-item-dropdown">
+              <a href="services.html" class="nav-link nav-link-dropdown" aria-expanded="false" aria-haspopup="true">
+                <svg class="nav-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg><span>Services</span>
+                <svg class="dropdown-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
               </a>
-              <a href="blog.html" class="nav-dropdown-item" role="menuitem">
-                <span class="dropdown-item-title">Blog &amp; Essays</span>
-                <span class="dropdown-item-desc">Critical commentary &amp; insights</span>
+              <div class="nav-dropdown-menu" role="menu">
+                <a href="services.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dd-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></span>
+                  <span class="nav-dd-text">
+                    <span class="dropdown-item-title">All Services Overview</span>
+                    <span class="dropdown-item-desc">Consulting suites &amp; transparent pricing</span>
+                  </span>
+                </a>
+                <a href="ai-training.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dd-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/><circle cx="12" cy="12" r="3"/></svg></span>
+                  <span class="nav-dd-text">
+                    <span class="dropdown-item-title">Corporate AI Training</span>
+                    <span class="dropdown-item-desc">Workforce acceleration &amp; playbooks</span>
+                  </span>
+                </a>
+                <a href="web-development.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dd-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span>
+                  <span class="nav-dd-text">
+                    <span class="dropdown-item-title">Web &amp; App Development</span>
+                    <span class="dropdown-item-desc">Sub-100ms lightweight web platforms</span>
+                  </span>
+                </a>
+                <a href="business-writing.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dd-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg></span>
+                  <span class="nav-dd-text">
+                    <span class="dropdown-item-title">Business Writing &amp; Decks</span>
+                    <span class="dropdown-item-desc">Company profiles &amp; investor pitch decks</span>
+                  </span>
+                </a>
+                <a href="editorial-writing.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dd-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></span>
+                  <span class="nav-dd-text">
+                    <span class="dropdown-item-title">Editorial &amp; AI Humanizing</span>
+                    <span class="dropdown-item-desc">Manuscript polish, novels &amp; executive CVs</span>
+                  </span>
+                </a>
+                <a href="digital-marketing.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dd-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></span>
+                  <span class="nav-dd-text">
+                    <span class="dropdown-item-title">Digital Marketing &amp; Retainers</span>
+                    <span class="dropdown-item-desc">Social media, video reels &amp; web care</span>
+                  </span>
+                </a>
+              </div>
+            </li>
+            <li><a href="brands.html" class="nav-link"><svg class="nav-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l18-5v12L3 13v-2z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg><span>Brands</span></a></li>
+            <li class="nav-item-dropdown">
+              <a href="training.html" class="nav-link nav-link-dropdown active" aria-expanded="false" aria-haspopup="true">
+                <svg class="nav-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 2 3 3 6 3s6-1 6-3v-5"/></svg><span>Training</span>
+                <svg class="dropdown-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
               </a>
-            </div>
-          </li>
-          <!-- Services with Dropdown -->
-          <li class="nav-item-dropdown">
-            <a href="services.html" class="nav-link nav-link-dropdown" aria-expanded="false" aria-haspopup="true">
-              <span>Services</span>
-              <svg class="dropdown-arrow" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
-            </a>
-            <div class="nav-dropdown-menu" role="menu">
-              <a href="services.html" class="nav-dropdown-item" role="menuitem">
-                <span class="dropdown-item-title">All Services Overview</span>
-                <span class="dropdown-item-desc">Consulting suites &amp; master price matrix</span>
+              <div class="nav-dropdown-menu" role="menu">
+                <a href="training.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dd-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 2 3 3 6 3s6-1 6-3v-5"/></svg></span>
+                  <span class="nav-dd-text">
+                    <span class="dropdown-item-title">All Training Programs</span>
+                    <span class="dropdown-item-desc">Academy curriculum &amp; coaching cohorts</span>
+                  </span>
+                </a>
+                <a href="ai-training.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dd-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/><circle cx="12" cy="12" r="3"/></svg></span>
+                  <span class="nav-dd-text">
+                    <span class="dropdown-item-title">Corporate AI Training</span>
+                    <span class="dropdown-item-desc">Workforce acceleration &amp; SOPs</span>
+                  </span>
+                </a>
+                <a href="ai-design-training.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dd-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="13.5" cy="6.5" r="1.5"/><circle cx="17.5" cy="10.5" r="1.5"/><circle cx="8.5" cy="7.5" r="1.5"/><circle cx="6.5" cy="12.5" r="1.5"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.9 0 1.6-.7 1.6-1.6 0-.4-.2-.8-.4-1.1-.3-.3-.4-.7-.4-1.1 0-.9.7-1.6 1.6-1.6h2c3 0 5.6-2.5 5.6-5.6C22 6 17.5 2 12 2z"/></svg></span>
+                  <span class="nav-dd-text">
+                    <span class="dropdown-item-title">AI for Design, Web &amp; Motion</span>
+                    <span class="dropdown-item-desc">Build sites, apps &amp; graphics with AI</span>
+                  </span>
+                </a>
+                <a href="ielts-prep.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dd-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
+                  <span class="nav-dd-text">
+                    <span class="dropdown-item-title">IELTS 8.5+ &amp; CELPIP Prep</span>
+                    <span class="dropdown-item-desc">Diagnostic assessment &amp; visa prep</span>
+                  </span>
+                </a>
+              </div>
+            </li>
+            <li class="nav-item-dropdown">
+              <a href="about.html" class="nav-link nav-link-dropdown" aria-expanded="false" aria-haspopup="true">
+                <svg class="nav-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 5-6 8-6s6.5 2 8 6"/></svg><span>About</span>
+                <svg class="dropdown-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
               </a>
-              <a href="ai-training.html" class="nav-dropdown-item" role="menuitem">
-                <span class="dropdown-item-title">Corporate AI Training ↗</span>
-                <span class="dropdown-item-desc">Workforce acceleration &amp; playbooks</span>
-              </a>
-              <a href="web-development.html" class="nav-dropdown-item" role="menuitem">
-                <span class="dropdown-item-title">Web &amp; App Development ↗</span>
-                <span class="dropdown-item-desc">Sub-100ms lightweight web platforms</span>
-              </a>
-              <a href="business-writing.html" class="nav-dropdown-item" role="menuitem">
-                <span class="dropdown-item-title">Business Writing &amp; Decks ↗</span>
-                <span class="dropdown-item-desc">Company profiles &amp; investor pitch decks</span>
-              </a>
-              <a href="editorial-writing.html" class="nav-dropdown-item" role="menuitem">
-                <span class="dropdown-item-title">Editorial &amp; AI Humanizing ↗</span>
-                <span class="dropdown-item-desc">Manuscript polish, novels &amp; executive CVs</span>
-              </a>
-              <a href="digital-marketing.html" class="nav-dropdown-item" role="menuitem">
-                <span class="dropdown-item-title">Digital Marketing &amp; Retainers ↗</span>
-                <span class="dropdown-item-desc">Social media, video reels &amp; web management</span>
-              </a>
-            </div>
-          </li>
-          <!-- Training Dropdown -->
-          <li class="nav-item-dropdown">
-            <a href="training.html" class="nav-link nav-link-dropdown active" aria-expanded="false" aria-haspopup="true">
-              <span>Training</span>
-              <svg class="dropdown-arrow" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
-            </a>
-            <div class="nav-dropdown-menu" role="menu">
-              <a href="ai-training.html" class="nav-dropdown-item active" role="menuitem">
-                <span class="dropdown-item-title">Corporate AI Training ↗</span>
-                <span class="dropdown-item-desc">Workforce acceleration &amp; SOPs</span>
-              </a>
-              <a href="ai-design-training.html" class="nav-dropdown-item" role="menuitem">
-                <span class="dropdown-item-title">AI for Design, Web &amp; Motion ↗</span>
-                <span class="dropdown-item-desc">Build sites, apps &amp; graphics with AI</span>
-              </a>
-              <a href="ielts-prep.html" class="nav-dropdown-item" role="menuitem">
-                <span class="dropdown-item-title">IELTS 8.5+ &amp; Test Prep ↗</span>
-                <span class="dropdown-item-desc">Diagnostic assessment &amp; visa prep</span>
-              </a>
-              <a href="training.html" class="nav-dropdown-item" role="menuitem">
-                <span class="dropdown-item-title">All Training Programs</span>
-                <span class="dropdown-item-desc">Full academy curriculum &amp; cohorts</span>
-              </a>
-            </div>
-          </li>
-          <li><a href="contact.html" class="nav-link">Contact</a></li>
-        </ul>
-      </nav>
-
-      <!-- Header Actions -->
-      <div class="header-actions">
-        <a href="#discovery-session" class="btn btn-sm btn-solid header-cta-btn" style="padding: 7px 18px; font-size: 0.82rem;">Book Discovery →</a>
-        <button class="theme-toggle-btn" aria-label="Toggle theme">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg> Dark
-        </button>
-        <button class="menu-trigger-btn directory-trigger-btn" aria-label="Open menu directory">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+              <div class="nav-dropdown-menu" role="menu">
+                <a href="about.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dd-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 5-6 8-6s6.5 2 8 6"/></svg></span>
+                  <span class="nav-dd-text">
+                    <span class="dropdown-item-title">About Me</span>
+                    <span class="dropdown-item-desc">Biography, speaking &amp; field research</span>
+                  </span>
+                </a>
+                <a href="testimonials.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dd-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span>
+                  <span class="nav-dd-text">
+                    <span class="dropdown-item-title">Testimonials</span>
+                    <span class="dropdown-item-desc">Verified LinkedIn recommendations</span>
+                  </span>
+                </a>
+                <a href="blog.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dd-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
+                  <span class="nav-dd-text">
+                    <span class="dropdown-item-title">Blog &amp; Essays</span>
+                    <span class="dropdown-item-desc">Critical commentary, data &amp; culture</span>
+                  </span>
+                </a>
+              </div>
+            </li>
+            <li><a href="contact.html" class="nav-link"><svg class="nav-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="M4 4l8 8 8-8"/></svg><span>Contact</span></a></li>
+          </ul>
+        </nav>
+        <button type="button" class="nb-menu-btn" aria-label="Open menu">
           <span>Menu</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
         </button>
       </div>
+      <span class="nb-neck" aria-hidden="true"></span>
+      <div class="nb-cta-pill">
+        <a href="contact.html#book-call" class="nb-cta-link">Let's Talk</a>
+        <a href="contact.html#book-call" class="nb-cta-arrow" aria-label="Book a strategy call">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+      <span class="nb-neck" aria-hidden="true"></span>
+      <button type="button" class="nb-theme-circle" aria-label="Toggle color theme" title="Toggle light/dark mode"></button>
     </div>
   </header>
 
   <main>
     <!-- HERO SECTION -->
-    <section style="padding: 64px 0 40px; border-bottom: 1px solid var(--line-grid);">
+    <section style="padding: 64px 0 40px; border-bottom: 1px solid var(--line-grid);" data-st-01="parallax" data-st-y="120" data-st-opacity="0.16">
       <div class="container">
         
         <!-- Status Beacon -->
         <div style="margin-bottom: 24px;">
-          <div class="hero-status-beacon" style="display: inline-flex; align-items: center; gap: 10px; padding: 6px 14px; background: rgba(229, 46, 46, 0.08); border: 1px solid var(--accent-red); border-radius: 9999px;">
+          <div class="hero-status-beacon" style="display: inline-flex; align-items: center; gap: 10px; padding: 6px 14px; background: rgba(0, 88, 64, 0.08); border: 1px solid var(--accent-red); border-radius: 9999px;">
             <span class="status-dot"></span>
-            <span style="font-family: var(--font-mono); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent-red); font-weight: 700;">
+            <span style="font-family: var(--font-mono); font-size: 0.96rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent-red); font-weight: 700;">
               CORPORATE &amp; SME WORKFORCE ACCELERATION · LAGOS, ABUJA &amp; VIRTUAL
             </span>
           </div>
@@ -332,11 +374,11 @@
               <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; border-top: 1px solid var(--line-grid); padding-top: 24px;">
                 <div>
                   <strong style="display: block; font-family: var(--font-display); font-size: 1.6rem; font-weight: 800; color: var(--accent-red);">15+ Hours</strong>
-                  <span style="font-size: 0.82rem; color: var(--ink-muted);">Saved per staff member each week</span>
+                  <span style="font-size: 1.02rem; color: var(--ink-muted);">Saved per staff member each week</span>
                 </div>
                 <div>
                   <strong style="display: block; font-family: var(--font-display); font-size: 1.6rem; font-weight: 800; color: var(--accent-red);">100%</strong>
-                  <span style="font-size: 0.82rem; color: var(--ink-muted);">Non-technical &amp; immediately actionable</span>
+                  <span style="font-size: 1.02rem; color: var(--ink-muted);">Non-technical &amp; immediately actionable</span>
                 </div>
               </div>
             </div>
@@ -352,34 +394,34 @@
                       <span class="anim-ping" style="position: absolute; display: inline-flex; height: 100%; width: 100%; border-radius: 50%; background-color: var(--accent-red); opacity: 0.75;"></span>
                       <span style="position: relative; display: inline-flex; border-radius: 50%; height: 10px; width: 10px; background-color: var(--accent-red);"></span>
                     </span>
-                    <span style="font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase; color: #A1A1AA; letter-spacing: 0.08em;">
+                    <span style="font-family: var(--font-mono); font-size: 1.02rem; text-transform: uppercase; color: #A1A1AA; letter-spacing: 0.08em;">
                       Live Web Deck
                     </span>
                   </div>
-                  <span style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--accent-red); font-weight: 700;">
+                  <span style="font-family: var(--font-mono); font-size: 0.94rem; color: var(--accent-red); font-weight: 700;">
                     01 / 08 SLIDES
                   </span>
                 </div>
 
                 <!-- Slide Mockup Visual -->
                 <div style="border-radius: 8px; background: #0A0A0A; border: 1px solid rgba(255,255,255,0.12); padding: 18px; margin-bottom: 18px;">
-                  <div style="font-size: 0.68rem; font-family: var(--font-mono); color: var(--accent-red); margin-bottom: 6px;">BOARD BRIEFING ROADMAP</div>
+                  <div style="font-size: 1.02rem; font-family: var(--font-mono); color: var(--accent-red); margin-bottom: 6px;">BOARD BRIEFING ROADMAP</div>
                   <h3 style="font-family: var(--font-display); font-size: 1.15rem; font-weight: 700; color: #fff; margin: 0 0 8px; line-height: 1.3;">
                     Practical AI for Enterprise &amp; SME Teams
                   </h3>
-                  <p style="font-size: 0.78rem; color: #9CA3AF; line-height: 1.4; margin: 0;">
+                  <p style="font-size: 0.96rem; color: #9CA3AF; line-height: 1.4; margin: 0;">
                     Complete slide deck for board meetings, leadership buy-in, and department directors.
                   </p>
                 </div>
 
                 <!-- Deck Feature Tags -->
-                <div style="display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 18px; font-family: var(--font-mono); font-size: 0.68rem; color: #A1A1AA;">
+                <div style="display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 18px; font-family: var(--font-mono); font-size: 1.02rem; color: #A1A1AA;">
                   <span style="padding: 3px 8px; background: rgba(255,255,255,0.06); border-radius: 4px;">Keyboard Navigation</span>
                   <span style="padding: 3px 8px; background: rgba(255,255,255,0.06); border-radius: 4px;">Fullscreen</span>
                   <span style="padding: 3px 8px; background: rgba(255,255,255,0.06); border-radius: 4px;">Print to PDF</span>
                 </div>
 
-                <a href="ai-pitch-deck.html" class="btn btn-solid btn-sm" style="width: 100%; justify-content: center; font-size: 0.82rem; padding: 10px 16px;">
+                <a href="ai-pitch-deck.html" class="btn btn-solid btn-sm" style="width: 100%; justify-content: center; font-size: 1.02rem; padding: 10px 16px;">
                   Launch Interactive Web Deck ↗
                 </a>
               </div>
@@ -392,7 +434,7 @@
     </section>
 
     <!-- SECTION: THE PROBLEM VS THE SOLUTION -->
-    <section style="padding: 64px 0; border-bottom: 1px solid var(--line-grid);">
+    <section style="padding: 64px 0; border-bottom: 1px solid var(--line-grid);" data-st-03="20" data-st-mobile-resolution="10" data-st-spread="5" data-st-height="125px">
       <div class="container">
         <div class="section-header" style="max-width: 760px; margin-bottom: 36px;">
           <span class="card-tag">THE REALITY IN MOST OFFICES TODAY</span>
@@ -409,7 +451,7 @@
           <div style="background-color: var(--bg-surface); border: 1px solid rgba(239, 68, 68, 0.4); border-radius: 12px; padding: 32px;">
             <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 16px;">
               <span style="display: inline-block; width: 12px; height: 12px; border-radius: 50%; background-color: #EF4444;"></span>
-              <strong style="font-family: var(--font-mono); text-transform: uppercase; color: #EF4444; font-size: 0.85rem; letter-spacing: 0.05em;">What Most Teams Do (The Money Pit)</strong>
+              <strong style="font-family: var(--font-mono); text-transform: uppercase; color: #EF4444; font-size: 0.95rem; letter-spacing: 0.05em;">What Most Teams Do (The Money Pit)</strong>
             </div>
             <ul style="list-style: none; padding: 0; display: flex; flex-direction: column; gap: 14px; font-size: 0.95rem; color: var(--ink-muted);">
               <li>✕ Employees use random, single-sentence prompts that produce generic, embarrassingly robotic copy.</li>
@@ -421,10 +463,10 @@
           </div>
 
           <!-- The Alfred Williams System -->
-          <div style="background-color: var(--bg-surface); border: 1px solid var(--accent-red); border-radius: 12px; padding: 32px; box-shadow: 0 8px 30px rgba(229, 46, 46, 0.08);">
+          <div style="background-color: var(--bg-surface); border: 1px solid var(--accent-red); border-radius: 12px; padding: 32px; box-shadow: 0 8px 30px rgba(0, 88, 64, 0.08);">
             <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 16px;">
               <span style="display: inline-block; width: 12px; height: 12px; border-radius: 50%; background-color: var(--accent-red);"></span>
-              <strong style="font-family: var(--font-mono); text-transform: uppercase; color: var(--accent-red); font-size: 0.85rem; letter-spacing: 0.05em;">The Alfred Williams Corporate Training System</strong>
+              <strong style="font-family: var(--font-mono); text-transform: uppercase; color: var(--accent-red); font-size: 0.95rem; letter-spacing: 0.05em;">The Alfred Williams Corporate Training System</strong>
             </div>
             <ul style="list-style: none; padding: 0; display: flex; flex-direction: column; gap: 14px; font-size: 0.95rem; color: var(--ink-primary);">
               <li>✓ Department-specific SOPs: Sales, Operations, HR, and Legal receive custom prompt templates matching their actual daily work.</li>
@@ -440,80 +482,103 @@
     </section>
 
     <!-- SECTION: 2D ANIMATED WORKFLOW AUTOMATION ARCHITECTURE -->
-    <section style="padding: 56px 0; border-bottom: 1px solid var(--line-grid); background-color: var(--bg-surface);">
+    <section style="padding: 56px 0; border-bottom: 1px solid var(--line-grid); background-color: var(--bg-surface);" data-st-03="20" data-st-mobile-resolution="10" data-st-spread="5" data-st-height="125px">
       <div class="container">
-        <div style="max-width: 980px; margin: 0 auto; text-align: center;">
-          <div class="editorial-chapter-badge">SYSTEM ARCHITECTURE · 2D VECTOR BLUEPRINT</div>
+        <div style="max-width: 1080px; margin: 0 auto; text-align: center;">
+          <div class="editorial-chapter-badge">System Architecture</div>
           <span class="card-tag">HOW IT ACTUALLY WORKS</span>
           <h2 style="font-family: var(--font-display); font-size: 2.2rem; font-weight: 700; margin: 12px 0 16px;">
-            The 2D Corporate AI Acceleration Architecture.
+            The Corporate AI Acceleration Architecture.
           </h2>
           <p style="color: var(--ink-muted); font-size: 1.05rem; line-height: 1.6; max-width: 70ch; margin: 0 auto 36px;">
             Converting raw, disorganized inputs into board-ready deliverables and verified client proposals through standardized prompts and secure governance.
           </p>
 
-          <!-- 2D Animated Vector Schematic -->
-          <div style="background-color: var(--bg-page); border: 1px solid var(--line-grid); border-radius: 12px; padding: 24px; position: relative; overflow: hidden;" aria-label="AI Workflow Schematic">
-            <svg viewBox="0 0 880 200" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 100%; height: auto; max-height: 220px; display: block;">
-              <!-- Flow Connection 1: Input to Engine -->
-              <path d="M 220 100 L 370 100" stroke="var(--line-grid)" stroke-width="2"/>
-              <path class="anim-dash" d="M 220 100 L 370 100" stroke="var(--accent-red)" stroke-width="2"/>
+          <!-- 3D Spatial Corporate AI Workflow Stage -->
+          <div class="pipeline-3d-stage" aria-label="3D Corporate AI Workflow Architecture" style="text-align: left;">
+            <div class="p3d-floor" aria-hidden="true"></div>
+            <div class="p3d-header-bar">
+              <span class="p3d-stage-tag">✦ Enterprise Prompt Pipeline</span>
+              <span class="p3d-stage-meta">03 STAGES · GOVERNANCE &amp; PRIVACY FIRST</span>
+            </div>
 
-              <!-- Flow Connection 2: Engine to Output -->
-              <path d="M 510 100 L 660 100" stroke="var(--line-grid)" stroke-width="2"/>
-              <path class="anim-dash" d="M 510 100 L 660 100" stroke="var(--accent-red)" stroke-width="2"/>
+            <div class="p3d-flow p3d-flow-3">
+              <!-- Node 1: Corporate Inputs -->
+              <div class="p3d-node">
+                <div class="p3d-orb" aria-hidden="true">
+                  <svg viewBox="0 0 64 64" fill="none">
+                    <polygon points="32,8 54,20 32,32 10,20" fill="#2A5B4B" stroke="#8CE9CA" stroke-width="1.4"/>
+                    <polygon points="10,20 32,32 32,54 10,42" fill="#133329" stroke="#53B896" stroke-width="1.4"/>
+                    <polygon points="54,20 32,32 32,54 54,42" fill="#0B221B" stroke="#3C9174" stroke-width="1.4"/>
+                    <circle cx="32" cy="20" r="4" fill="#E7FF25"/>
+                  </svg>
+                </div>
+                <div class="p3d-step">01 · Corporate Inputs</div>
+                <div class="p3d-title">Raw Operational Data</div>
+                <div class="p3d-pills">
+                  <span class="p3d-pill">• Messy RFP &amp; Bid Documents</span>
+                  <span class="p3d-pill">• Unstructured Meeting Audio</span>
+                  <span class="p3d-pill">• Complex Excel Spreadsheets</span>
+                </div>
+              </div>
 
-              <!-- Node 1: Input Cluster (Left) -->
-              <g transform="translate(30, 35)">
-                <rect width="190" height="130" rx="8" fill="var(--bg-surface)" stroke="var(--line-grid)" stroke-width="1.2"/>
-                <text x="18" y="26" font-family="var(--font-mono)" font-size="8.5" fill="var(--ink-faint)" letter-spacing="0.1em">01 · CORPORATE INPUTS</text>
-                
-                <rect x="16" y="38" width="158" height="22" rx="4" fill="rgba(229,46,46,0.06)" stroke="rgba(229,46,46,0.2)"/>
-                <text x="24" y="53" font-family="var(--font-display)" font-size="9" font-weight="600" fill="var(--ink-primary)">• Messy RFP &amp; Bid Documents</text>
-                
-                <rect x="16" y="66" width="158" height="22" rx="4" fill="rgba(229,46,46,0.06)" stroke="rgba(229,46,46,0.2)"/>
-                <text x="24" y="81" font-family="var(--font-display)" font-size="9" font-weight="600" fill="var(--ink-primary)">• Unstructured Meeting Audio</text>
-                
-                <rect x="16" y="94" width="158" height="22" rx="4" fill="rgba(229,46,46,0.06)" stroke="rgba(229,46,46,0.2)"/>
-                <text x="24" y="109" font-family="var(--font-display)" font-size="9" font-weight="600" fill="var(--ink-primary)">• Complex Excel Spreadsheets</text>
-              </g>
+              <div class="p3d-beam" aria-hidden="true"></div>
 
-              <!-- Node 2: Central AI Acceleration Engine (Center) -->
-              <g transform="translate(370, 25)">
-                <rect width="140" height="150" rx="10" fill="var(--bg-surface)" stroke="var(--accent-red)" stroke-width="2"/>
-                <circle cx="70" cy="55" r="28" fill="rgba(229,46,46,0.1)" stroke="var(--accent-red)" stroke-width="1.5" class="anim-pulse"/>
-                
-                <!-- Center Core Icon -->
-                <path d="M 64 55 L 70 45 L 76 55 L 70 65 Z" fill="var(--accent-red)"/>
-                <circle cx="70" cy="55" r="4" fill="#FFFFFF"/>
-                
-                <text x="70" y="102" text-anchor="middle" font-family="var(--font-display)" font-size="11" font-weight="700" fill="var(--ink-primary)">Alfred Williams</text>
-                <text x="70" y="116" text-anchor="middle" font-family="var(--font-mono)" font-size="8.5" fill="var(--accent-red)" font-weight="600">AI PROMPT ENGINE</text>
-                <text x="70" y="132" text-anchor="middle" font-family="var(--font-mono)" font-size="7.5" fill="var(--ink-faint)">Governance &amp; Privacy</text>
-              </g>
+              <!-- Node 2: Central AI Prompt Engine -->
+              <div class="p3d-node is-core">
+                <div class="p3d-orb" aria-hidden="true">
+                  <svg viewBox="0 0 72 72" fill="none">
+                    <g class="p3d-orb-spin" opacity="0.72">
+                      <ellipse cx="36" cy="36" rx="30" ry="12" stroke="#E7FF25" stroke-width="1.5" stroke-dasharray="6 5" transform="rotate(-24 36 36)"/>
+                    </g>
+                    <polygon points="36,10 56,28 36,62 16,28" fill="#0B6E50" stroke="#E7FF25" stroke-width="1.6"/>
+                    <polygon points="36,10 56,28 36,36" fill="#2ED39D" opacity="0.88"/>
+                    <polygon points="36,10 16,28 36,36" fill="#12996E"/>
+                    <circle cx="36" cy="32" r="4.5" fill="#E7FF25"/>
+                  </svg>
+                </div>
+                <div class="p3d-step">Core Engine</div>
+                <div class="p3d-title">Alfred Williams</div>
+                <div class="p3d-sub">AI Prompt Engine</div>
+                <div class="p3d-pills">
+                  <span class="p3d-pill is-accent">Governance &amp; Privacy</span>
+                </div>
+              </div>
 
-              <!-- Node 3: Output Cluster (Right) -->
-              <g transform="translate(660, 35)">
-                <rect width="190" height="130" rx="8" fill="var(--bg-surface)" stroke="var(--line-grid)" stroke-width="1.2"/>
-                <text x="18" y="26" font-family="var(--font-mono)" font-size="8.5" fill="var(--accent-ember)" letter-spacing="0.1em">02 · VERIFIED OUTPUTS</text>
-                
-                <rect x="16" y="38" width="158" height="22" rx="4" fill="rgba(34,197,94,0.08)" stroke="rgba(34,197,94,0.3)"/>
-                <text x="24" y="53" font-family="var(--font-display)" font-size="9" font-weight="600" fill="var(--ink-primary)">✓ 15-Page Winning Proposal</text>
-                
-                <rect x="16" y="66" width="158" height="22" rx="4" fill="rgba(34,197,94,0.08)" stroke="rgba(34,197,94,0.3)"/>
-                <text x="24" y="81" font-family="var(--font-display)" font-size="9" font-weight="600" fill="var(--ink-primary)">✓ 1-Page Executive Action Memo</text>
-                
-                <rect x="16" y="94" width="158" height="22" rx="4" fill="rgba(34,197,94,0.08)" stroke="rgba(34,197,94,0.3)"/>
-                <text x="24" y="109" font-family="var(--font-display)" font-size="9" font-weight="600" fill="var(--ink-primary)">✓ PII-Safe Financial Insight</text>
-              </g>
-            </svg>
+              <div class="p3d-beam" aria-hidden="true"></div>
+
+              <!-- Node 3: Verified Outputs -->
+              <div class="p3d-node is-live">
+                <div class="p3d-orb" aria-hidden="true">
+                  <svg viewBox="0 0 64 64" fill="none">
+                    <defs>
+                      <radialGradient id="corpOutGrad" cx="35%" cy="30%" r="68%">
+                        <stop offset="0%" stop-color="#D1FAE5"/>
+                        <stop offset="45%" stop-color="#10B981"/>
+                        <stop offset="100%" stop-color="#064E3B"/>
+                      </radialGradient>
+                    </defs>
+                    <circle cx="32" cy="32" r="22" stroke="#34D399" stroke-width="1.3" stroke-dasharray="4 4" opacity="0.7"/>
+                    <circle cx="32" cy="32" r="14" fill="url(#corpOutGrad)"/>
+                    <path d="M26 32.5L30.2 36.5L38.5 27.5" stroke="#062119" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <div class="p3d-step">02 · Verified Outputs</div>
+                <div class="p3d-title">Board-Ready Assets</div>
+                <div class="p3d-pills">
+                  <span class="p3d-pill is-emerald">✓ 15-Page Winning Proposal</span>
+                  <span class="p3d-pill is-emerald">✓ 1-Page Executive Action Memo</span>
+                  <span class="p3d-pill is-emerald">✓ PII-Safe Financial Insight</span>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
     <!-- SECTION: THE 4-PILLAR PRACTICAL CURRICULUM -->
-    <section style="padding: 64px 0; border-bottom: 1px solid var(--line-grid);">
+    <section style="padding: 64px 0; border-bottom: 1px solid var(--line-grid);" data-st-03="20" data-st-mobile-resolution="10" data-st-spread="5" data-st-height="125px">
       <div class="container">
         <div class="section-header" style="max-width: 760px; margin-bottom: 36px;">
           <span class="card-tag">PRACTICAL SKILLS FOR EVERY DEPARTMENT</span>
@@ -529,15 +594,15 @@
           
           <div class="curriculum-card">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
-              <span style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--accent-red); font-weight: 700;">MODULE 01</span>
-              <div style="width: 36px; height: 36px; border-radius: 8px; background: rgba(229,46,46,0.1); display: flex; align-items: center; justify-content: center; color: var(--accent-red);">
+              <span style="font-family: var(--font-mono); font-size: 1rem; color: var(--accent-red); font-weight: 700;">MODULE 01</span>
+              <div style="width: 36px; height: 36px; border-radius: 8px; background: rgba(0,88,64,0.1); display: flex; align-items: center; justify-content: center; color: var(--accent-red);">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
               </div>
             </div>
             <h3 style="font-family: var(--font-display); font-size: 1.3rem; font-weight: 700; margin: 0 0 8px;">
               Executive Automation &amp; Admin
             </h3>
-            <p style="font-size: 0.9rem; color: var(--ink-muted); line-height: 1.6; margin-bottom: 14px;">
+            <p style="font-size: 1rem; color: var(--ink-muted); line-height: 1.6; margin-bottom: 14px;">
               Eliminate administrative bottlenecks for leadership and managers.
             </p>
             <ul class="feature-list" style="margin: 0;">
@@ -550,15 +615,15 @@
 
           <div class="curriculum-card">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
-              <span style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--accent-red); font-weight: 700;">MODULE 02</span>
-              <div style="width: 36px; height: 36px; border-radius: 8px; background: rgba(229,46,46,0.1); display: flex; align-items: center; justify-content: center; color: var(--accent-red);">
+              <span style="font-family: var(--font-mono); font-size: 1rem; color: var(--accent-red); font-weight: 700;">MODULE 02</span>
+              <div style="width: 36px; height: 36px; border-radius: 8px; background: rgba(0,88,64,0.1); display: flex; align-items: center; justify-content: center; color: var(--accent-red);">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
               </div>
             </div>
             <h3 style="font-family: var(--font-display); font-size: 1.3rem; font-weight: 700; margin: 0 0 8px;">
               Sales, Proposals &amp; Winning Copy
             </h3>
-            <p style="font-size: 0.9rem; color: var(--ink-muted); line-height: 1.6; margin-bottom: 14px;">
+            <p style="font-size: 1rem; color: var(--ink-muted); line-height: 1.6; margin-bottom: 14px;">
               Win more commercial contracts in half the preparation time.
             </p>
             <ul class="feature-list" style="margin: 0;">
@@ -571,15 +636,15 @@
 
           <div class="curriculum-card">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
-              <span style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--accent-red); font-weight: 700;">MODULE 03</span>
-              <div style="width: 36px; height: 36px; border-radius: 8px; background: rgba(229,46,46,0.1); display: flex; align-items: center; justify-content: center; color: var(--accent-red);">
+              <span style="font-family: var(--font-mono); font-size: 1rem; color: var(--accent-red); font-weight: 700;">MODULE 03</span>
+              <div style="width: 36px; height: 36px; border-radius: 8px; background: rgba(0,88,64,0.1); display: flex; align-items: center; justify-content: center; color: var(--accent-red);">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
               </div>
             </div>
             <h3 style="font-family: var(--font-display); font-size: 1.3rem; font-weight: 700; margin: 0 0 8px;">
               Financial Sheets &amp; Operations
             </h3>
-            <p style="font-size: 0.9rem; color: var(--ink-muted); line-height: 1.6; margin-bottom: 14px;">
+            <p style="font-size: 1rem; color: var(--ink-muted); line-height: 1.6; margin-bottom: 14px;">
               Turn raw, intimidating spreadsheets into clear operational strategy.
             </p>
             <ul class="feature-list" style="margin: 0;">
@@ -592,15 +657,15 @@
 
           <div class="curriculum-card">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
-              <span style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--accent-red); font-weight: 700;">MODULE 04</span>
-              <div style="width: 36px; height: 36px; border-radius: 8px; background: rgba(229,46,46,0.1); display: flex; align-items: center; justify-content: center; color: var(--accent-red);">
+              <span style="font-family: var(--font-mono); font-size: 1rem; color: var(--accent-red); font-weight: 700;">MODULE 04</span>
+              <div style="width: 36px; height: 36px; border-radius: 8px; background: rgba(0,88,64,0.1); display: flex; align-items: center; justify-content: center; color: var(--accent-red);">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
               </div>
             </div>
             <h3 style="font-family: var(--font-display); font-size: 1.3rem; font-weight: 700; margin: 0 0 8px;">
               Corporate Data Security &amp; Safety
             </h3>
-            <p style="font-size: 0.9rem; color: var(--ink-muted); line-height: 1.6; margin-bottom: 14px;">
+            <p style="font-size: 1rem; color: var(--ink-muted); line-height: 1.6; margin-bottom: 14px;">
               Protect your business from intellectual property and compliance disasters.
             </p>
             <ul class="feature-list" style="margin: 0;">
@@ -616,7 +681,7 @@
     </section>
 
     <!-- SECTION: THE FINANCIAL MATH & ROI -->
-    <section style="padding: 64px 0; border-bottom: 1px solid var(--line-grid);">
+    <section style="padding: 64px 0; border-bottom: 1px solid var(--line-grid);" data-st-03="20" data-st-mobile-resolution="10" data-st-spread="5" data-st-height="125px">
       <div class="container">
         <div class="roi-box">
           <div style="display: grid; grid-template-columns: 1.2fr 1fr; gap: 36px; align-items: center;">
@@ -632,7 +697,7 @@
                 <strong style="color: var(--accent-red); font-size: 1.15rem; display: block; margin-bottom: 6px;">
                   10 staff × 15 wasted hours/week = 600 hours wasted every month.
                 </strong>
-                <span style="font-size: 0.92rem; color: var(--ink-muted);">
+                <span style="font-size: 1.02rem; color: var(--ink-muted);">
                   That equates to over <strong>₦1,200,000 in lost payroll productivity every single month</strong>. A one-time investment of ₦650,000 in team AI acceleration recovers this lost time immediately.
                 </span>
               </div>
@@ -677,14 +742,14 @@
           <!-- Package 1: Executive 1-Day Masterclass -->
           <div class="pricing-card-corporate">
             <div style="aspect-ratio: 16 / 9; overflow: hidden; border-radius: 8px; margin-bottom: 20px; border: 1px solid var(--line-grid);">
-              <img src="assets/illust-ai-masterclass.jpg" alt="Executive AI Masterclass 2D Cartoon Illustration" style="width: 100%; height: 100%; object-fit: cover;">
+              <img src="assets/photos/ai-masterclass.jpg" alt="Executive AI Masterclass Editorial Photograph" style="width: 100%; height: 100%; object-fit: cover;">
             </div>
             <div>
               <span class="card-tag">FORMAT 01 · LEADERSHIP INTENSIVE</span>
               <h3 style="font-family: var(--font-display); font-size: 1.5rem; font-weight: 700; margin: 12px 0 6px;">
                 Executive AI Masterclass
               </h3>
-              <p style="font-size: 0.88rem; color: var(--ink-muted); margin-bottom: 20px;">
+              <p style="font-size: 0.98rem; color: var(--ink-muted); margin-bottom: 20px;">
                 Designed specifically for CEOs, Managing Directors, Partners, and C-Suite executives who need strategic mastery without technical clutter.
               </p>
               
@@ -692,7 +757,7 @@
                 <div style="font-family: var(--font-display); font-size: 2.2rem; font-weight: 800; color: var(--ink-primary);">
                   ₦250,000 <span style="font-size: 1rem; color: var(--ink-muted); font-weight: 400;">/ $250</span>
                 </div>
-                <div style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--accent-red); margin-top: 4px;">
+                <div style="font-family: var(--font-mono); font-size: 1rem; color: var(--accent-red); margin-top: 4px;">
                   Single-day intensive (3.5 hours) · Up to 5 leaders
                 </div>
               </div>
@@ -715,18 +780,18 @@
 
           <!-- Package 2: Corporate Team 2-Week Sprint (Featured) -->
           <div class="pricing-card-corporate featured">
-            <div style="position: absolute; top: -12px; right: 24px; background-color: var(--accent-red); color: #fff; font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700; padding: 4px 12px; border-radius: 9999px; text-transform: uppercase;">
+            <div style="position: absolute; top: -12px; right: 24px; background-color: var(--accent-red); color: #fff; font-family: var(--font-mono); font-size: 1.02rem; font-weight: 700; padding: 4px 12px; border-radius: 9999px; text-transform: uppercase;">
               Most Popular Corporate Option
             </div>
             <div style="aspect-ratio: 16 / 9; overflow: hidden; border-radius: 8px; margin-bottom: 20px; border: 1px solid var(--line-grid);">
-              <img src="assets/illust-ai-team-sprint.jpg" alt="Corporate Team AI Sprint 2D Cartoon Illustration" style="width: 100%; height: 100%; object-fit: cover;">
+              <img src="assets/photos/ai-team-sprint.jpg" alt="Corporate Team AI Sprint Editorial Photograph" style="width: 100%; height: 100%; object-fit: cover;">
             </div>
             <div>
               <span class="card-tag">FORMAT 02 · FULL WORKFORCE SPRINT</span>
               <h3 style="font-family: var(--font-display); font-size: 1.5rem; font-weight: 700; margin: 12px 0 6px;">
                 Team AI Acceleration Sprint
               </h3>
-              <p style="font-size: 0.88rem; color: var(--ink-muted); margin-bottom: 20px;">
+              <p style="font-size: 0.98rem; color: var(--ink-muted); margin-bottom: 20px;">
                 Comprehensive department-wide transformation for operations, sales, marketing, client service, and administration.
               </p>
               
@@ -734,7 +799,7 @@
                 <div style="font-family: var(--font-display); font-size: 2.2rem; font-weight: 800; color: var(--accent-red);">
                   ₦650,000 <span style="font-size: 1rem; color: var(--ink-muted); font-weight: 400;">/ $700</span>
                 </div>
-                <div style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--accent-red); margin-top: 4px;">
+                <div style="font-family: var(--font-mono); font-size: 1rem; color: var(--accent-red); margin-top: 4px;">
                   2-week hybrid program · Up to 25 team members
                 </div>
               </div>
@@ -760,14 +825,14 @@
           <!-- Package 3: Chief AI Officer Advisory Retainer -->
           <div class="pricing-card-corporate">
             <div style="aspect-ratio: 16 / 9; overflow: hidden; border-radius: 8px; margin-bottom: 20px; border: 1px solid var(--line-grid);">
-              <img src="assets/illust-ai-chief-retainer.jpg" alt="Chief AI Officer Advisory 2D Cartoon Illustration" style="width: 100%; height: 100%; object-fit: cover;">
+              <img src="assets/photos/ai-advisory.jpg" alt="Chief AI Officer Advisory Editorial Photograph" style="width: 100%; height: 100%; object-fit: cover;">
             </div>
             <div>
               <span class="card-tag">FORMAT 03 · ONGOING TRANSFORMATION</span>
               <h3 style="font-family: var(--font-display); font-size: 1.5rem; font-weight: 700; margin: 12px 0 6px;">
                 Chief AI Officer Retainer
               </h3>
-              <p style="font-size: 0.88rem; color: var(--ink-muted); margin-bottom: 20px;">
+              <p style="font-size: 0.98rem; color: var(--ink-muted); margin-bottom: 20px;">
                 Dedicated monthly AI leadership. We continuously audit workflows, implement modern AI tools, and keep your company ahead of competitors.
               </p>
               
@@ -775,7 +840,7 @@
                 <div style="font-family: var(--font-display); font-size: 2.2rem; font-weight: 800; color: var(--ink-primary);">
                   ₦1,250,000 <span style="font-size: 1rem; color: var(--ink-muted); font-weight: 400;">/ $1,400</span>
                 </div>
-                <div style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--accent-red); margin-top: 4px;">
+                <div style="font-family: var(--font-mono); font-size: 1rem; color: var(--accent-red); margin-top: 4px;">
                   Monthly retainer · Direct founder/board access
                 </div>
               </div>
@@ -809,9 +874,9 @@
         <div style="background-color: var(--bg-page); border: 1px solid var(--line-grid); border-top: 4px solid var(--accent-red); border-radius: 16px; padding: 40px; box-shadow: 0 16px 40px rgba(0,0,0,0.06);">
           <div style="display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 40px; align-items: center;">
             <div>
-              <div style="display: inline-flex; align-items: center; gap: 8px; padding: 4px 12px; background: rgba(229, 46, 46, 0.1); border-radius: 9999px; margin-bottom: 14px;">
+              <div style="display: inline-flex; align-items: center; gap: 8px; padding: 4px 12px; background: rgba(0, 88, 64, 0.1); border-radius: 9999px; margin-bottom: 14px;">
                 <span class="status-dot"></span>
-                <span style="font-family: var(--font-mono); font-size: 0.75rem; text-transform: uppercase; color: var(--accent-red); font-weight: 700; letter-spacing: 0.08em;">
+                <span style="font-family: var(--font-mono); font-size: 0.94rem; text-transform: uppercase; color: var(--accent-red); font-weight: 700; letter-spacing: 0.08em;">
                   FEATURED PRESENTATION ARTIFACT
                 </span>
               </div>
@@ -819,7 +884,7 @@
                 Explore the Interactive Executive Web Pitch Deck.
               </h2>
               <p style="color: var(--ink-muted); font-size: 1.05rem; line-height: 1.6; margin-bottom: 24px;">
-                Presenting to your board, partners, or C-suite? I have engineered a dedicated 8-slide interactive web presentation deck. It features keyboard slide navigation (<kbd style="background: var(--bg-surface); border: 1px solid var(--line-grid); padding: 2px 6px; border-radius: 4px; font-family: var(--font-mono); font-size: 0.8rem;">←</kbd> <kbd style="background: var(--bg-surface); border: 1px solid var(--line-grid); padding: 2px 6px; border-radius: 4px; font-family: var(--font-mono); font-size: 0.8rem;">→</kbd>), fullscreen mode, live slide counters, ROI calculations, and one-click print-to-PDF formatting.
+                Presenting to your board, partners, or C-suite? I have engineered a dedicated 8-slide interactive web presentation deck. It features keyboard slide navigation (<kbd style="background: var(--bg-surface); border: 1px solid var(--line-grid); padding: 2px 6px; border-radius: 4px; font-family: var(--font-mono); font-size: 1rem;">←</kbd> <kbd style="background: var(--bg-surface); border: 1px solid var(--line-grid); padding: 2px 6px; border-radius: 4px; font-family: var(--font-mono); font-size: 1rem;">→</kbd>), fullscreen mode, live slide counters, ROI calculations, and one-click print-to-PDF formatting.
               </p>
               
               <div style="display: flex; gap: 14px; flex-wrap: wrap;">
@@ -835,17 +900,17 @@
             <!-- Visual Slide Preview Mockup Card -->
             <div style="background: #0A0A0A; color: #fff; border: 1px solid rgba(255,255,255,0.15); border-radius: 12px; padding: 24px; position: relative; overflow: hidden; box-shadow: 0 12px 30px rgba(0,0,0,0.5);">
               <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 12px; margin-bottom: 16px;">
-                <span style="font-family: var(--font-mono); font-size: 0.72rem; color: #8F9995;">SLIDE 01 OF 08 · DECK PREVIEW</span>
-                <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--accent-red); font-weight: 700;">LIVE INTERACTIVE</span>
+                <span style="font-family: var(--font-mono); font-size: 1.02rem; color: #8F9995;">SLIDE 01 OF 08 · DECK PREVIEW</span>
+                <span style="font-family: var(--font-mono); font-size: 1.02rem; color: var(--accent-red); font-weight: 700;">LIVE INTERACTIVE</span>
               </div>
-              <div style="display: inline-block; padding: 2px 8px; background: rgba(229,46,46,0.2); border: 1px solid var(--accent-red); border-radius: 4px; font-family: var(--font-mono); font-size: 0.68rem; color: #FF6B6B; margin-bottom: 10px;">EXECUTIVE BRIEFING</div>
+              <div style="display: inline-block; padding: 2px 8px; background: rgba(0,88,64,0.2); border: 1px solid var(--accent-red); border-radius: 4px; font-family: var(--font-mono); font-size: 1.02rem; color: #FF6B6B; margin-bottom: 10px;">EXECUTIVE BRIEFING</div>
               <h4 style="font-family: var(--font-display); font-size: 1.25rem; font-weight: 700; margin: 0 0 10px; color: #fff;">
                 Practical AI for Enterprise &amp; SME Teams
               </h4>
-              <p style="font-size: 0.82rem; color: #A1A1AA; line-height: 1.5; margin-bottom: 16px;">
+              <p style="font-size: 1.02rem; color: #A1A1AA; line-height: 1.5; margin-bottom: 16px;">
                 Eliminating 15+ hours of weekly clerical busywork per employee with zero coding required.
               </p>
-              <div style="display: flex; gap: 8px; align-items: center; font-family: var(--font-mono); font-size: 0.72rem; color: #71717A;">
+              <div style="display: flex; gap: 8px; align-items: center; font-family: var(--font-mono); font-size: 1.02rem; color: #71717A;">
                 <span>• Arrow Keys Enabled</span>
                 <span>• Fullscreen ⛶</span>
                 <span>• Print to PDF</span>
@@ -977,54 +1042,66 @@
   </main>
 
   <!-- Global Footer -->
-  <footer class="site-footer">
+  <footer class="site-footer" id="terminal" data-st-01="reveal" data-st-y="110" data-st-opacity="0.35">
     <div class="container">
-      <div class="footer-grid">
+      <div class="ft-columns">
         <div>
-          <h2 class="footer-heading">
-            Let's build<br>something <em>worth</em><br>remembering.
-          </h2>
+          <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px;">
+            <span style="width: 38px; height: 38px; border-radius: 9999px; background: rgba(255,255,255,0.08); display: inline-flex; align-items: center; justify-content: center;">
+              <svg width="20" height="20" viewBox="0 0 48 48" fill="none"><path d="M10 34L17.5 14L24 27L30.5 14L38 34" stroke="#F9F9F9" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="12" r="3" fill="#E7FF25"/></svg>
+            </span>
+            <span style="font-family: var(--font-display); font-size: 1.05rem; font-weight: 500;">Alfred E. Williams</span>
+          </div>
+          <div class="ft-brand-tag">
+            Web Architect · Corporate AI Trainer<br>
+            © 2026 · Lagos, Nigeria / Worldwide
+          </div>
         </div>
-        <div class="footer-contacts">
-          <button class="contact-row-btn" data-copy-email="officialwilliamsae@gmail.com" aria-label="Copy email address to clipboard">
-            <span style="display: flex; align-items: center; gap: 12px;">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M4 4l8 8 8-8"/></svg>
-              <span style="font-weight: 500;">officialwilliamsae@gmail.com</span>
-            </span>
-            <span style="font-size: 0.72rem; color: var(--accent-red); text-transform: uppercase; font-weight: 700; letter-spacing: 0.08em;">Click to Copy</span>
+        <div>
+          <div class="ft-col-label">Navigate</div>
+          <ul class="ft-links">
+            <li><a href="works.html">Works</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="brands.html">Brands</a></li>
+            <li><a href="training.html">Training</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+            <li><a href="blog.html">Blog &amp; Essays</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="ft-col-label">Connect</div>
+          <ul class="ft-links">
+            <li><a href="https://linkedin.com/in/williams-e-alfred/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+            <li><a href="https://www.instagram.com/officialwilliamsae/" target="_blank" rel="noopener">Instagram ↗</a></li>
+            <li><a href="https://wa.me/2348176939974" target="_blank" rel="noopener">WhatsApp ↗</a></li>
+            <li><a href="https://twol101.wordpress.com/" target="_blank" rel="noopener">TWOL Journal ↗</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="ft-col-label">Contact</div>
+          <button type="button" class="ft-contact-email" data-copy-email="officialwilliamsae@gmail.com" aria-label="Copy email address">
+            <span>officialwilliamsae@gmail.com</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" opacity="0.6"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
           </button>
-
-          <a href="tel:+2348176939974" class="contact-row-btn">
-            <span style="display: flex; align-items: center; gap: 12px;">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.8 19.8 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.8 19.8 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.13.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0122 16.92z"/></svg>
-              <span>+234 817 693 9974</span>
-            </span>
-            <span style="font-size: 0.72rem; color: #9CA3AF;">Call Direct</span>
-          </a>
-
-          <a href="https://linkedin.com/in/williams-e-alfred/" target="_blank" rel="noopener" class="contact-row-btn">
-            <span style="display: flex; align-items: center; gap: 12px;">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-              <span>linkedin.com/in/williams-e-alfred</span>
-            </span>
-            <span style="font-size: 0.72rem; color: #9CA3AF;">Connect ↗</span>
-          </a>
+          <a href="tel:+2348176939974" class="ft-contact-phone">+234 817 693 9974</a>
+          <a href="contact.html#book-call" class="btn btn-lime btn-sm">Schedule a Strategy Call →</a>
         </div>
       </div>
-      <div class="monumental-wordmark" aria-hidden="true">WILLIAMS.</div>
-      
       <div class="footer-sub-bar">
-        <span>© 2026 Alfred E. Williams. All rights reserved.</span>
         <span>
           <a href="privacy.html" class="footer-legal-link">Privacy Policy</a>
-          <span style="opacity: 0.3; margin: 0 8px;">/</span>
+          <span style="opacity: 0.35; margin: 0 10px;">·</span>
           <a href="terms.html" class="footer-legal-link">Terms of Usage</a>
         </span>
-        <span>Lagos, Nigeria · Operating Across London, New York &amp; Tokyo</span>
+        <button type="button" class="ft-back-top">Back to top ↑</button>
       </div>
+      <div class="monumental-wordmark" data-word="williams." aria-hidden="true">williams.</div>
     </div>
   </footer>
 
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.14/dist/ScrollTrigger.min.js"></script>
   <script src="js/components.js"></script>
   <script>
     function toggleFaq(header) {

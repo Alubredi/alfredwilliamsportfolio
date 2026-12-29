@@ -5,129 +5,164 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>About Alfred E. Williams — Systems Architect, Writer &amp; Growth Engineer</title>
   <link rel="stylesheet" href="css/main.css">
-  <!-- GSAP & ScrollTrigger for kinetic motion & transitions -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 </head>
 <body>
 
-  <!-- Structural 12-Column Hairline Blueprint Overlay -->
-  <div class="structural-grid-overlay" aria-hidden="true">
-    <div></div><div></div><div></div><div></div>
-    <div></div><div></div><div></div><div></div>
-    <div></div><div></div><div></div><div></div>
-  </div>
-
   <div class="scroll-progress-bar"></div>
-  <div class="cursor-dot"></div>
-  <div class="cursor-ring"></div>
-
   <!-- Global Header -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="index.html" class="brandmark">
-        <span class="status-dot"></span>
-        <span>Alfred <strong>E. Williams</strong></span>
+  <header class="site-header atlas-nav">
+    <div class="atlas-nav-bar">
+      <a href="index.html" class="nb-brand-circle" aria-label="Alfred E. Williams — Home">
+        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M10 34L17.5 14L24 27L30.5 14L38 34" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="24" cy="12" r="2.8" fill="#E7FF25"/>
+        </svg>
       </a>
-
-      <nav aria-label="Primary Navigation">
-        <ul class="nav-menu">
-          <li><a href="index.html" class="nav-link">Home</a></li>
-          <li><a href="works.html" class="nav-link">Works</a></li>
-          <li><a href="brands.html" class="nav-link">Brands &amp; Social</a></li>
-          <!-- About with Dropdown (Blog under About) -->
-          <li class="nav-item-dropdown">
-            <a href="about.html" class="nav-link nav-link-dropdown active" aria-expanded="false" aria-haspopup="true">
-              <span>About</span>
-              <svg class="dropdown-arrow" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
-            </a>
-            <div class="nav-dropdown-menu" role="menu">
-              <a href="about.html" class="nav-dropdown-item active" role="menuitem">
-                <span class="dropdown-item-title">About Me</span>
-                <span class="dropdown-item-desc">Biography, philosophy &amp; SME field research</span>
+      <span class="nb-neck" aria-hidden="true"></span>
+      <div class="nb-nav-pill">
+        <nav aria-label="Primary Navigation">
+          <ul class="nav-menu">
+            <li><a href="index.html" class="nav-link"><svg class="nav-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"/></svg><span>Home</span></a></li>
+            <li><a href="works.html" class="nav-link"><svg class="nav-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>Works</span></a></li>
+            <li class="nav-item-dropdown">
+              <a href="services.html" class="nav-link nav-link-dropdown" aria-expanded="false" aria-haspopup="true">
+                <svg class="nav-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg><span>Services</span>
+                <svg class="dropdown-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
               </a>
-              <a href="blog.html" class="nav-dropdown-item" role="menuitem">
-                <span class="dropdown-item-title">Blog &amp; Essays</span>
-                <span class="dropdown-item-desc">Critical commentary, data &amp; culture</span>
+              <div class="nav-dropdown-menu" role="menu">
+                <a href="services.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dd-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></span>
+                  <span class="nav-dd-text">
+                    <span class="dropdown-item-title">All Services Overview</span>
+                    <span class="dropdown-item-desc">Consulting suites &amp; transparent pricing</span>
+                  </span>
+                </a>
+                <a href="ai-training.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dd-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/><circle cx="12" cy="12" r="3"/></svg></span>
+                  <span class="nav-dd-text">
+                    <span class="dropdown-item-title">Corporate AI Training</span>
+                    <span class="dropdown-item-desc">Workforce acceleration &amp; playbooks</span>
+                  </span>
+                </a>
+                <a href="web-development.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dd-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span>
+                  <span class="nav-dd-text">
+                    <span class="dropdown-item-title">Web &amp; App Development</span>
+                    <span class="dropdown-item-desc">Sub-100ms lightweight web platforms</span>
+                  </span>
+                </a>
+                <a href="business-writing.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dd-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg></span>
+                  <span class="nav-dd-text">
+                    <span class="dropdown-item-title">Business Writing &amp; Decks</span>
+                    <span class="dropdown-item-desc">Company profiles &amp; investor pitch decks</span>
+                  </span>
+                </a>
+                <a href="editorial-writing.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dd-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></span>
+                  <span class="nav-dd-text">
+                    <span class="dropdown-item-title">Editorial &amp; AI Humanizing</span>
+                    <span class="dropdown-item-desc">Manuscript polish, novels &amp; executive CVs</span>
+                  </span>
+                </a>
+                <a href="digital-marketing.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dd-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></span>
+                  <span class="nav-dd-text">
+                    <span class="dropdown-item-title">Digital Marketing &amp; Retainers</span>
+                    <span class="dropdown-item-desc">Social media, video reels &amp; web care</span>
+                  </span>
+                </a>
+              </div>
+            </li>
+            <li><a href="brands.html" class="nav-link"><svg class="nav-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l18-5v12L3 13v-2z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg><span>Brands</span></a></li>
+            <li class="nav-item-dropdown">
+              <a href="training.html" class="nav-link nav-link-dropdown" aria-expanded="false" aria-haspopup="true">
+                <svg class="nav-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 2 3 3 6 3s6-1 6-3v-5"/></svg><span>Training</span>
+                <svg class="dropdown-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
               </a>
-            </div>
-          </li>
-          <!-- Services with Dropdown -->
-          <li class="nav-item-dropdown">
-            <a href="services.html" class="nav-link nav-link-dropdown" aria-expanded="false" aria-haspopup="true">
-              <span>Services</span>
-              <svg class="dropdown-arrow" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
-            </a>
-            <div class="nav-dropdown-menu" role="menu">
-              <a href="services.html" class="nav-dropdown-item" role="menuitem">
-                <span class="dropdown-item-title">All Services Overview</span>
-                <span class="dropdown-item-desc">Consulting suites &amp; master price matrix</span>
+              <div class="nav-dropdown-menu" role="menu">
+                <a href="training.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dd-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 2 3 3 6 3s6-1 6-3v-5"/></svg></span>
+                  <span class="nav-dd-text">
+                    <span class="dropdown-item-title">All Training Programs</span>
+                    <span class="dropdown-item-desc">Academy curriculum &amp; coaching cohorts</span>
+                  </span>
+                </a>
+                <a href="ai-training.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dd-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/><circle cx="12" cy="12" r="3"/></svg></span>
+                  <span class="nav-dd-text">
+                    <span class="dropdown-item-title">Corporate AI Training</span>
+                    <span class="dropdown-item-desc">Workforce acceleration &amp; SOPs</span>
+                  </span>
+                </a>
+                <a href="ai-design-training.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dd-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="13.5" cy="6.5" r="1.5"/><circle cx="17.5" cy="10.5" r="1.5"/><circle cx="8.5" cy="7.5" r="1.5"/><circle cx="6.5" cy="12.5" r="1.5"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.9 0 1.6-.7 1.6-1.6 0-.4-.2-.8-.4-1.1-.3-.3-.4-.7-.4-1.1 0-.9.7-1.6 1.6-1.6h2c3 0 5.6-2.5 5.6-5.6C22 6 17.5 2 12 2z"/></svg></span>
+                  <span class="nav-dd-text">
+                    <span class="dropdown-item-title">AI for Design, Web &amp; Motion</span>
+                    <span class="dropdown-item-desc">Build sites, apps &amp; graphics with AI</span>
+                  </span>
+                </a>
+                <a href="ielts-prep.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dd-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
+                  <span class="nav-dd-text">
+                    <span class="dropdown-item-title">IELTS 8.5+ &amp; CELPIP Prep</span>
+                    <span class="dropdown-item-desc">Diagnostic assessment &amp; visa prep</span>
+                  </span>
+                </a>
+              </div>
+            </li>
+            <li class="nav-item-dropdown">
+              <a href="about.html" class="nav-link nav-link-dropdown active" aria-expanded="false" aria-haspopup="true">
+                <svg class="nav-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 5-6 8-6s6.5 2 8 6"/></svg><span>About</span>
+                <svg class="dropdown-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
               </a>
-              <a href="ai-training.html" class="nav-dropdown-item" role="menuitem">
-                <span class="dropdown-item-title">Corporate AI Training ↗</span>
-                <span class="dropdown-item-desc">Workforce acceleration &amp; playbooks</span>
-              </a>
-              <a href="web-development.html" class="nav-dropdown-item" role="menuitem">
-                <span class="dropdown-item-title">Web &amp; App Development ↗</span>
-                <span class="dropdown-item-desc">Sub-100ms lightweight web platforms</span>
-              </a>
-              <a href="business-writing.html" class="nav-dropdown-item" role="menuitem">
-                <span class="dropdown-item-title">Business Writing &amp; Decks ↗</span>
-                <span class="dropdown-item-desc">Company profiles &amp; investor pitch decks</span>
-              </a>
-              <a href="editorial-writing.html" class="nav-dropdown-item" role="menuitem">
-                <span class="dropdown-item-title">Editorial &amp; AI Humanizing ↗</span>
-                <span class="dropdown-item-desc">Manuscript polish, novels &amp; executive CVs</span>
-              </a>
-              <a href="digital-marketing.html" class="nav-dropdown-item" role="menuitem">
-                <span class="dropdown-item-title">Digital Marketing &amp; Retainers ↗</span>
-                <span class="dropdown-item-desc">Social media, video reels &amp; web management</span>
-              </a>
-            </div>
-          </li>
-          <!-- Training Dropdown -->
-          <li class="nav-item-dropdown">
-            <a href="training.html" class="nav-link nav-link-dropdown" aria-expanded="false" aria-haspopup="true">
-              <span>Training</span>
-              <svg class="dropdown-arrow" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
-            </a>
-            <div class="nav-dropdown-menu" role="menu">
-              <a href="ai-training.html" class="nav-dropdown-item" role="menuitem">
-                <span class="dropdown-item-title">Corporate AI Training ↗</span>
-                <span class="dropdown-item-desc">Workforce acceleration &amp; SOPs</span>
-              </a>
-              <a href="ai-design-training.html" class="nav-dropdown-item" role="menuitem">
-                <span class="dropdown-item-title">AI for Design, Web &amp; Motion ↗</span>
-                <span class="dropdown-item-desc">Build sites, apps &amp; graphics with AI</span>
-              </a>
-              <a href="ielts-prep.html" class="nav-dropdown-item" role="menuitem">
-                <span class="dropdown-item-title">IELTS 8.5+ &amp; Test Prep ↗</span>
-                <span class="dropdown-item-desc">Diagnostic assessment &amp; visa prep</span>
-              </a>
-              <a href="training.html" class="nav-dropdown-item" role="menuitem">
-                <span class="dropdown-item-title">All Training Programs</span>
-                <span class="dropdown-item-desc">Full academy curriculum &amp; cohorts</span>
-              </a>
-            </div>
-          </li>
-          <li><a href="contact.html" class="nav-link">Contact</a></li>
-        </ul>
-      </nav>
-
-      <div class="header-actions">
-        <button class="theme-toggle-btn" aria-label="Toggle theme"></button>
-        <button class="menu-trigger-btn directory-trigger-btn" aria-label="Open menu directory">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+              <div class="nav-dropdown-menu" role="menu">
+                <a href="about.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dd-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 5-6 8-6s6.5 2 8 6"/></svg></span>
+                  <span class="nav-dd-text">
+                    <span class="dropdown-item-title">About Me</span>
+                    <span class="dropdown-item-desc">Biography, speaking &amp; field research</span>
+                  </span>
+                </a>
+                <a href="testimonials.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dd-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span>
+                  <span class="nav-dd-text">
+                    <span class="dropdown-item-title">Testimonials</span>
+                    <span class="dropdown-item-desc">Verified LinkedIn recommendations</span>
+                  </span>
+                </a>
+                <a href="blog.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dd-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
+                  <span class="nav-dd-text">
+                    <span class="dropdown-item-title">Blog &amp; Essays</span>
+                    <span class="dropdown-item-desc">Critical commentary, data &amp; culture</span>
+                  </span>
+                </a>
+              </div>
+            </li>
+            <li><a href="contact.html" class="nav-link"><svg class="nav-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="M4 4l8 8 8-8"/></svg><span>Contact</span></a></li>
+          </ul>
+        </nav>
+        <button type="button" class="nb-menu-btn" aria-label="Open menu">
           <span>Menu</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
         </button>
-        <a href="contact.html" class="btn btn-sm btn-solid" style="padding: 8px 18px; font-size: 0.78rem;">Let's Talk →</a>
       </div>
+      <span class="nb-neck" aria-hidden="true"></span>
+      <div class="nb-cta-pill">
+        <a href="contact.html#book-call" class="nb-cta-link">Let's Talk</a>
+        <a href="contact.html#book-call" class="nb-cta-arrow" aria-label="Book a strategy call">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+      <span class="nb-neck" aria-hidden="true"></span>
+      <button type="button" class="nb-theme-circle" aria-label="Toggle color theme" title="Toggle light/dark mode"></button>
     </div>
   </header>
 
   <main>
     <!-- Monumental Header Section -->
-    <section id="biography" data-session-title="Biography" style="padding: 44px 0 36px; border-bottom: 1px solid var(--line-grid);">
+    <section id="biography" data-session-title="Biography" style="padding: 44px 0 54px; border-bottom: 1px solid var(--line-grid);" data-st-01="parallax" data-st-y="130" data-st-opacity="0.16">
       <div class="container">
         
         <div class="editorial-chapter-badge">ABOUT ALFRED E. WILLIAMS</div>
@@ -142,9 +177,9 @@
         <!-- Alfred Portrait + Quick Stats Grid -->
         <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 36px; align-items: center; margin-top: 32px;">
           
-          <div style="position: relative; border: 1px solid var(--line-grid); border-radius: 12px; overflow: hidden; background-color: var(--bg-surface);">
-            <img src="assets/alfred-photo.jpg" alt="Alfred E. Williams Editorial Portrait" style="width: 100%; height: auto; display: block; filter: grayscale(15%);">
-            <div style="position: absolute; bottom: 0; left: 0; right: 0; padding: 16px 20px; background: linear-gradient(transparent, rgba(9,12,11,0.92)); color: #FAF9F5; font-family: var(--font-mono); font-size: 0.8rem; display: flex; justify-content: space-between;">
+          <div style="position: relative; border: 1px solid var(--line-grid); border-radius: 28px; overflow: hidden; background-color: #0E0E0E; box-shadow: 0 24px 56px rgba(0,0,0,0.12);">
+            <img src="assets/alfred-portrait-studio.jpg" alt="Alfred E. Williams Editorial Portrait" style="width: 100%; height: auto; display: block; ">
+            <div style="position: absolute; bottom: 0; left: 0; right: 0; padding: 16px 20px; background: rgba(14,14,14,0.80); backdrop-filter: blur(12px); color: #F9F9F9; font-family: var(--font-display); font-size: 0.96rem; border-radius: 14px; margin: 12px; display: flex; justify-content: space-between;">
               <span>Alfred E. Williams, B.A. (Hons.) UNILAG</span>
               <span style="color: var(--accent-red); font-weight: 700;">Lagos, Nigeria</span>
             </div>
@@ -152,12 +187,12 @@
 
           <div style="display: flex; flex-direction: column; gap: 24px;">
             <div style="padding: 26px 28px; background-color: var(--bg-surface); border: 1px solid var(--line-grid); border-left: 3px solid var(--accent-red); border-radius: 12px;">
-              <span style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--accent-red); text-transform: uppercase; font-weight: 700;">My Mission &amp; Approach</span>
+              <span style="font-family: var(--font-mono); font-size: 0.94rem; color: var(--accent-red); text-transform: uppercase; font-weight: 700;">My Mission &amp; Approach</span>
               <h3 style="font-family: var(--font-display); font-size: 1.25rem; font-weight: 700; margin: 6px 0 10px;">High-Impact Systems Built for Real-World Growth</h3>
               <p style="font-size: 0.96rem; color: var(--ink-primary); line-height: 1.65; margin-bottom: 10px;">
                 I bridge the gap between <strong>persuasive communication, cutting-edge web architecture, and practical AI automation</strong>. I don't believe in vague theories or buzzwords. Everything I build or teach is designed to solve real operational bottlenecks, save hours of manual work, and generate measurable revenue.
               </p>
-              <p style="font-size: 0.92rem; color: var(--ink-muted); line-height: 1.6; margin-bottom: 10px;">
+              <p style="font-size: 1.02rem; color: var(--ink-muted); line-height: 1.6; margin-bottom: 10px;">
                 Whether training corporate teams on <strong>Generative AI workflows</strong>, building <strong>sub-100ms websites</strong>, running multi-platform <strong>social media management retainers</strong>, meticulously <strong>humanizing AI-generated book and essay manuscripts</strong> to achieve 0% AI detection, or mentoring candidates to score <strong>8.5+ on IELTS</strong>, my standard is simple: excellence, speed, and real-world results.
               </p>
             </div>
@@ -165,46 +200,46 @@
             <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px;">
               <div class="metric-card scrolly-fade">
                 <div class="metric-top-row">
-                  <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--accent-ember);">CHRONOLOGY</span>
+                  <span style="font-family: var(--font-mono); font-size: 1.02rem; color: var(--accent-ember);">CHRONOLOGY</span>
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
                 </div>
                 <div class="metric-number-display" style="font-size: 2.2rem;">
                   <span class="counter-number" data-counter-target="10" data-counter-suffix="+">10+</span>
                 </div>
-                <div class="metric-label-text" style="font-size: 0.72rem;">Years Cross-Disciplinary</div>
+                <div class="metric-label-text" style="font-size: 1.02rem;">Years Cross-Disciplinary</div>
               </div>
 
               <div class="metric-card scrolly-fade">
                 <div class="metric-top-row">
-                  <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--accent-ember);">FIELD STUDY</span>
+                  <span style="font-family: var(--font-mono); font-size: 1.02rem; color: var(--accent-ember);">FIELD STUDY</span>
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
                 </div>
                 <div class="metric-number-display" style="font-size: 2.2rem;">
                   <span class="counter-number" data-counter-target="551" data-counter-suffix="">551</span>
                 </div>
-                <div class="metric-label-text" style="font-size: 0.72rem;">Lagos SMEs Mapped</div>
+                <div class="metric-label-text" style="font-size: 1.02rem;">Lagos SMEs Mapped</div>
               </div>
 
               <div class="metric-card scrolly-fade">
                 <div class="metric-top-row">
-                  <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--accent-ember);">INTELLIGENCE</span>
+                  <span style="font-family: var(--font-mono); font-size: 1.02rem; color: var(--accent-ember);">INTELLIGENCE</span>
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 8h10M7 12h10M7 16h6"/></svg>
                 </div>
                 <div class="metric-number-display" style="font-size: 2.2rem;">
                   <span class="counter-number" data-counter-target="2500" data-counter-suffix="+">2,500+</span>
                 </div>
-                <div class="metric-label-text" style="font-size: 0.72rem;">Dossiers Indexed</div>
+                <div class="metric-label-text" style="font-size: 1.02rem;">Dossiers Indexed</div>
               </div>
 
               <div class="metric-card scrolly-fade">
                 <div class="metric-top-row">
-                  <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--accent-ember);">SUCCESS</span>
+                  <span style="font-family: var(--font-mono); font-size: 1.02rem; color: var(--accent-ember);">SUCCESS</span>
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
                 </div>
                 <div class="metric-number-display" style="font-size: 2.2rem;">
                   <span class="counter-number" data-counter-target="90" data-counter-suffix="%+">90%+</span>
                 </div>
-                <div class="metric-label-text" style="font-size: 0.72rem;">F-1 Visa &amp; IELTS Success</div>
+                <div class="metric-label-text" style="font-size: 1.02rem;">F-1 Visa &amp; IELTS Success</div>
               </div>
             </div>
 
@@ -216,22 +251,22 @@
     </section>
 
     <!-- CHAPTER 01: Academic Foundations -->
-    <section id="chapter-01" data-session-title="01 · Academic Craft" style="padding: 44px 0; border-bottom: 1px solid var(--line-grid);">
+    <section id="chapter-01" data-session-title="01 · Academic Craft" style="padding: 56px 0; border-bottom: 1px solid var(--line-grid); background-color: var(--bg-page);" data-st-03="20" data-st-mobile-resolution="10" data-st-spread="5" data-st-height="125px">
       <div class="container">
         <div style="display: grid; grid-template-columns: 3.8fr 6.2fr; gap: 36px; align-items: start;">
           <div>
-            <div class="editorial-chapter-badge">ACADEMIA · UNILAG ARCHIVE</div>
+            <div class="editorial-chapter-badge">University of Lagos</div>
             <span class="card-tag">Chapter 01</span>
             <h2 style="font-family: var(--font-display); font-size: 2.1rem; font-weight: 700; margin-top: 8px;">Academic Foundations &amp; Critical Scholarship</h2>
-            <p style="font-family: var(--font-mono); font-size: 0.85rem; color: var(--ink-faint); margin-top: 10px;">2014 – 2018 · University of Lagos</p>
+            <p style="font-family: var(--font-mono); font-size: 0.95rem; color: var(--ink-faint); margin-top: 10px;">2014 – 2018 · University of Lagos</p>
             
             <div class="editorial-marginalia" style="margin-bottom: 18px;">
               <strong>Archival Document:</strong> Contributing sub-editor on the landmark 145-page Presidential Committee on North-East Initiative (PCNI) Report under President Muhammadu Buhari's administration.
             </div>
 
-            <!-- Visual Breather: 2D Cartoon Illustration -->
-            <div class="editorial-illustration-frame" style="border-radius: 12px; overflow: hidden; border: 1px solid var(--line-grid); box-shadow: 0 4px 18px rgba(0,0,0,0.04);">
-              <img src="assets/illust-editorial-writing.png" alt="Alfred E. Williams Literary Studies &amp; Editorial Craft 2D Cartoon Illustration" loading="lazy" style="width: 100%; height: auto; display: block;">
+            <!-- Visual Breather: Alfred E. Williams Studio Profile with Red Pen -->
+            <div class="editorial-illustration-frame" style="border-radius: 16px; overflow: hidden; border: 1px solid var(--line-grid); box-shadow: 0 12px 32px rgba(0,0,0,0.12); background-color: #111;">
+              <img src="assets/alfred-profile-pen.jpg" alt="Alfred E. Williams holding a red pen in dramatic studio side profile" loading="lazy" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: center 22%; display: block;">
             </div>
           </div>
           <div style="font-size: 1.05rem; line-height: 1.7; color: var(--ink-muted);">
@@ -250,18 +285,18 @@
     </section>
 
     <!-- CHAPTER 02: Lagos Commercial Field Study -->
-    <section id="chapter-02" data-session-title="02 · 551 SMEs Study" style="padding: 44px 0; border-bottom: 1px solid var(--line-grid); background-color: var(--bg-surface);">
+    <section id="chapter-02" data-session-title="02 · 551 SMEs Study" style="padding: 56px 0; border-bottom: 1px solid var(--line-grid); background-color: var(--bg-mist);" data-st-03="20" data-st-mobile-resolution="10" data-st-spread="5" data-st-height="125px">
       <div class="container">
         <div style="display: grid; grid-template-columns: 3.8fr 6.2fr; gap: 36px; align-items: start;">
           <div>
             <div class="editorial-chapter-badge">PRIMARY ECONOMIC FIELDWORK</div>
             <span class="card-tag">Chapter 02</span>
             <h2 style="font-family: var(--font-display); font-size: 2.1rem; font-weight: 700; margin-top: 8px;">The 551 SMEs Lagos Commercial Field Study</h2>
-            <p style="font-family: var(--font-mono); font-size: 0.85rem; color: var(--ink-faint); margin-top: 10px;">Primary Economic Field Research · 9 Districts</p>
+            <p style="font-family: var(--font-mono); font-size: 0.95rem; color: var(--ink-faint); margin-top: 10px;">Primary Economic Field Research · 9 Districts</p>
 
-            <!-- Visual Breather: 2D Cartoon Illustration -->
+            <!-- Visual Breather: Editorial Photograph -->
             <div class="editorial-illustration-frame" style="margin-top: 18px; border-radius: 12px; overflow: hidden; border: 1px solid var(--line-grid); box-shadow: 0 4px 18px rgba(0,0,0,0.04);">
-              <img src="assets/illust-lagos-fieldwork.png" alt="Alfred E. Williams Field Research with 551 Lagos SMEs 2D Cartoon Illustration" loading="lazy" style="width: 100%; height: auto; display: block;">
+              <img src="assets/photos/lagos-fieldwork.jpg" alt="Alfred E. Williams Field Research with 551 Lagos SMEs Editorial Photograph" loading="lazy" style="width: 100%; height: auto; display: block;">
             </div>
           </div>
           <div style="font-size: 1.05rem; line-height: 1.7; color: var(--ink-muted);">
@@ -286,22 +321,22 @@
     </section>
 
     <!-- CHAPTER 03: Academic Operations -->
-    <section id="chapter-03" data-session-title="03 · Admissions" style="padding: 44px 0; border-bottom: 1px solid var(--line-grid);">
+    <section id="chapter-03" data-session-title="03 · Admissions" style="padding: 56px 0; border-bottom: 1px solid var(--line-grid); background-color: var(--bg-page);" data-st-03="20" data-st-mobile-resolution="10" data-st-spread="5" data-st-height="125px">
       <div class="container">
         <div style="display: grid; grid-template-columns: 3.8fr 6.2fr; gap: 36px; align-items: start;">
           <div>
             <div class="editorial-chapter-badge">PEDAGOGICAL LEADERSHIP</div>
             <span class="card-tag">Chapter 03</span>
             <h2 style="font-family: var(--font-display); font-size: 2.1rem; font-weight: 700; margin-top: 8px;">Academic Operations &amp; High-Stakes Admissions</h2>
-            <p style="font-family: var(--font-mono); font-size: 0.85rem; color: var(--ink-faint); margin-top: 10px;">2016 – 2024 · Gresfor &amp; Light Heights</p>
+            <p style="font-family: var(--font-mono); font-size: 0.95rem; color: var(--ink-faint); margin-top: 10px;">2016 – 2024 · Gresfor &amp; Light Heights</p>
             
             <div class="editorial-marginalia" style="margin-bottom: 18px;">
               <strong>Success Metric:</strong> Sustained an extraordinary 90%+ US F-1 Visa approval rate across 50+ candidates coached via the proprietary Consular Q&amp;A framework.
             </div>
 
-            <!-- Visual Breather: 2D Cartoon Illustration -->
+            <!-- Visual Breather: Editorial Photograph -->
             <div class="editorial-illustration-frame" style="border-radius: 12px; overflow: hidden; border: 1px solid var(--line-grid); box-shadow: 0 4px 18px rgba(0,0,0,0.04);">
-              <img src="assets/illust-prep-visa.jpg" alt="Alfred E. Williams Admissions &amp; Visa Coaching 2D Cartoon Illustration" loading="lazy" style="width: 100%; height: auto; display: block;">
+              <img src="assets/photos/visa-admissions.jpg" alt="Alfred E. Williams Admissions &amp; Visa Coaching Editorial Photograph" loading="lazy" style="width: 100%; height: auto; display: block;">
             </div>
           </div>
           <div style="font-size: 1.05rem; line-height: 1.7; color: var(--ink-muted);">
@@ -320,18 +355,18 @@
     </section>
 
     <!-- CHAPTER 04: Creative Expression -->
-    <section id="chapter-04" data-session-title="04 · Creative Sound" style="padding: 44px 0; border-bottom: 1px solid var(--line-grid); background-color: var(--bg-surface);">
+    <section id="chapter-04" data-session-title="04 · Creative Sound" style="padding: 56px 0; border-bottom: 1px solid var(--line-grid); background-color: var(--bg-mist);" data-st-03="20" data-st-mobile-resolution="10" data-st-spread="5" data-st-height="125px">
       <div class="container">
         <div style="display: grid; grid-template-columns: 3.8fr 6.2fr; gap: 36px; align-items: start;">
           <div>
             <div class="editorial-chapter-badge">ACOUSTIC &amp; KINETIC ARTS</div>
             <span class="card-tag">Chapter 04</span>
             <h2 style="font-family: var(--font-display); font-size: 2.1rem; font-weight: 700; margin-top: 8px;">Creative Expression: Dance, Movement &amp; Sound</h2>
-            <p style="font-family: var(--font-mono); font-size: 0.85rem; color: var(--ink-faint); margin-top: 10px;">Choreography &amp; Sonic Design</p>
+            <p style="font-family: var(--font-mono); font-size: 0.95rem; color: var(--ink-faint); margin-top: 10px;">Choreography &amp; Sonic Design</p>
 
-            <!-- Visual Breather: 2D Cartoon Illustration -->
+            <!-- Visual Breather: Editorial Photograph -->
             <div class="editorial-illustration-frame" style="margin-top: 18px; border-radius: 12px; overflow: hidden; border: 1px solid var(--line-grid); box-shadow: 0 4px 18px rgba(0,0,0,0.04);">
-              <img src="assets/illust-sound-dance-studio.png" alt="Alfred E. Williams Creative Sound Studio &amp; Movement 2D Cartoon Illustration" loading="lazy" style="width: 100%; height: auto; display: block;">
+              <img src="assets/photos/sound-studio.jpg" alt="Alfred E. Williams Creative Sound Studio &amp; Movement Editorial Photograph" loading="lazy" style="width: 100%; height: auto; display: block;">
             </div>
           </div>
           <div style="font-size: 1.05rem; line-height: 1.7; color: var(--ink-muted);">
@@ -347,7 +382,7 @@
     </section>
 
     <!-- KEYNOTE SPEAKING, WORKSHOPS & PANELS SECTION -->
-    <section id="speaking" data-session-title="Keynote Speaking" style="padding: 48px 0; border-bottom: 1px solid var(--line-grid);">
+    <section id="speaking" data-session-title="Keynote Speaking" style="padding: 60px 0; border-bottom: 1px solid var(--line-grid); background-color: var(--bg-page);" data-st-03="20" data-st-mobile-resolution="10" data-st-spread="5" data-st-height="125px">
       <div class="container">
         <div style="display: grid; grid-template-columns: 3.8fr 6.2fr; gap: 36px; align-items: start;">
           <div>
@@ -360,9 +395,9 @@
               I regularly deliver keynote presentations, panel contributions, and dynamic hands-on workshops for corporate conferences, university symposiums, youth assemblies, and executive retreats.
             </p>
 
-            <!-- Visual Breather: 2D Cartoon Illustration of Keynote Speaking -->
-            <div class="editorial-illustration-frame" style="margin: 20px 0; border-radius: 12px; overflow: hidden; border: 1px solid var(--line-grid); box-shadow: 0 4px 18px rgba(0,0,0,0.04);">
-              <img src="assets/illust-keynote-speaking.jpg" alt="Alfred E. Williams Keynote Speaking at Corporate Summit 2D Cartoon Illustration" loading="lazy" style="width: 100%; height: auto; display: block;">
+            <!-- Visual Breather: Alfred E. Williams Presenting Live Training -->
+            <div class="editorial-illustration-frame" style="margin: 20px 0; border-radius: 16px; overflow: hidden; border: 1px solid var(--line-grid); box-shadow: 0 12px 32px rgba(0,0,0,0.12); background-color: #111;">
+              <img src="assets/alfred-live-training.jpg" alt="Alfred E. Williams delivering a live workshop presentation in front of a projector and whiteboard" loading="lazy" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: center 20%; display: block;">
             </div>
 
             <div style="margin-top: 20px; display: flex; flex-direction: column; gap: 12px;">
@@ -375,35 +410,35 @@
             </div>
           </div>
 
-          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
-            <div style="background-color: var(--bg-surface); border: 1px solid var(--line-grid); border-top: 3px solid var(--accent-red); padding: 22px; border-radius: 12px;">
-              <div style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--accent-red); font-weight: 700; margin-bottom: 6px;">TOPIC 01</div>
+          <div class="speaking-topics-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+            <div class="speaking-topic-card" style="background-color: var(--bg-surface); border: 1px solid var(--line-grid); border-top: 3px solid var(--accent-red); padding: 22px; border-radius: 12px;">
+              <div style="font-family: var(--font-mono); font-size: 1.02rem; color: var(--accent-red); font-weight: 700; margin-bottom: 6px;">TOPIC 01</div>
               <h4 style="font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; margin-bottom: 8px;">Practical AI for African Businesses</h4>
-              <p style="font-size: 0.88rem; color: var(--ink-muted); line-height: 1.55;">
+              <p style="font-size: 0.98rem; color: var(--ink-muted); line-height: 1.55;">
                 Demystifying Generative AI for corporate teams, SMEs, and founders. Real-world workflows to 3x productivity and eliminate manual grind.
               </p>
             </div>
 
-            <div style="background-color: var(--bg-surface); border: 1px solid var(--line-grid); border-top: 3px solid var(--accent-red); padding: 22px; border-radius: 12px;">
-              <div style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--accent-red); font-weight: 700; margin-bottom: 6px;">TOPIC 02</div>
+            <div class="speaking-topic-card" style="background-color: var(--bg-surface); border: 1px solid var(--line-grid); border-top: 3px solid var(--accent-red); padding: 22px; border-radius: 12px;">
+              <div style="font-family: var(--font-mono); font-size: 1.02rem; color: var(--accent-red); font-weight: 700; margin-bottom: 6px;">TOPIC 02</div>
               <h4 style="font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; margin-bottom: 8px;">Building High-Income Digital Careers</h4>
-              <p style="font-size: 0.88rem; color: var(--ink-muted); line-height: 1.55;">
+              <p style="font-size: 0.98rem; color: var(--ink-muted); line-height: 1.55;">
                 Practical career advice for university students, graduates, and young professionals transitioning into global tech and high-value consulting.
               </p>
             </div>
 
-            <div style="background-color: var(--bg-surface); border: 1px solid var(--line-grid); border-top: 3px solid var(--accent-red); padding: 22px; border-radius: 12px;">
-              <div style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--accent-red); font-weight: 700; margin-bottom: 6px;">TOPIC 03</div>
+            <div class="speaking-topic-card" style="background-color: var(--bg-surface); border: 1px solid var(--line-grid); border-top: 3px solid var(--accent-red); padding: 22px; border-radius: 12px;">
+              <div style="font-family: var(--font-mono); font-size: 1.02rem; color: var(--accent-red); font-weight: 700; margin-bottom: 6px;">TOPIC 03</div>
               <h4 style="font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; margin-bottom: 8px;">The Global Admissions Playbook</h4>
-              <p style="font-size: 0.88rem; color: var(--ink-muted); line-height: 1.55;">
+              <p style="font-size: 0.98rem; color: var(--ink-muted); line-height: 1.55;">
                 How African scholars can conquer standardized tests (IELTS 8.5+, GRE), write winning SOPs, and pass US F-1 visa interviews.
               </p>
             </div>
 
-            <div style="background-color: var(--bg-surface); border: 1px solid var(--line-grid); border-top: 3px solid var(--accent-red); padding: 22px; border-radius: 12px;">
-              <div style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--accent-red); font-weight: 700; margin-bottom: 6px;">TOPIC 04</div>
+            <div class="speaking-topic-card" style="background-color: var(--bg-surface); border: 1px solid var(--line-grid); border-top: 3px solid var(--accent-red); padding: 22px; border-radius: 12px;">
+              <div style="font-family: var(--font-mono); font-size: 1.02rem; color: var(--accent-red); font-weight: 700; margin-bottom: 6px;">TOPIC 04</div>
               <h4 style="font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; margin-bottom: 8px;">High-Speed Web Systems &amp; UX</h4>
-              <p style="font-size: 0.88rem; color: var(--ink-muted); line-height: 1.55;">
+              <p style="font-size: 0.98rem; color: var(--ink-muted); line-height: 1.55;">
                 Engineering sub-100ms lightweight web applications that thrive in bandwidth-constrained, volatile macroeconomic environments.
               </p>
             </div>
@@ -413,24 +448,24 @@
     </section>
 
     <!-- CONSULTING DISCIPLINES & COMPETENCY MATRIX SECTION -->
-    <section id="practices" data-session-title="Consulting Practices" style="padding: 44px 0; border-bottom: 1px solid var(--line-grid); background-color: var(--bg-surface);">
+    <section id="practices" data-session-title="Consulting Practices" style="padding: 56px 0; border-bottom: 1px solid var(--line-grid); background-color: var(--bg-mist);" data-st-03="20" data-st-mobile-resolution="10" data-st-spread="5" data-st-height="125px">
       <div class="container">
         
         <div class="section-head">
           <span class="section-num">05</span>
           <h2 class="section-title">Core Services &amp; Competency Matrix</h2>
           <div class="section-rule"></div>
-          <a href="services.html" class="card-link" style="font-size: 0.85rem;">View All Packages &amp; Pricing ↗</a>
+          <a href="services.html" class="card-link" style="font-size: 0.95rem;">View All Packages &amp; Pricing ↗</a>
         </div>
 
         <p style="color: var(--ink-muted); font-size: 1.08rem; margin-top: -36px; margin-bottom: 30px; max-width: 68ch; line-height: 1.6;">
           Six core service suites bridging corporate AI training, web development, business writing, career positioning, video production, and elite admissions coaching.
         </p>
 
-        <!-- Visual Breather Centerpiece: 2D Cartoon Illustration of Multi-Disciplinary Practice -->
+        <!-- Visual Breather Centerpiece: Editorial Photograph of Multi-Disciplinary Practice -->
         <div style="margin-bottom: 36px; border-radius: 14px; overflow: hidden; border: 1px solid var(--line-grid); background: var(--bg-page); box-shadow: 0 4px 20px rgba(0,0,0,0.04); display: grid; grid-template-columns: 1fr 1fr; gap: 0; align-items: center;">
           <div style="padding: 32px 36px;">
-            <div class="editorial-chapter-badge">THE POLYMATH ATELIER</div>
+            <div class="editorial-chapter-badge">Multi-Disciplinary Practice</div>
             <h3 style="font-family: var(--font-display); font-size: 1.7rem; font-weight: 700; margin: 10px 0 14px; line-height: 1.25;">
               Zero Bloat. High Precision. Across Code, Copy &amp; Intelligence.
             </h3>
@@ -443,22 +478,22 @@
             </div>
           </div>
           <div style="height: 100%; min-height: 280px; background-color: #F8F9FA;">
-            <img src="assets/illust-consulting-matrix.jpg" alt="Alfred E. Williams Multi-Disciplinary Consulting Command Center 2D Cartoon Illustration" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+            <img src="assets/photos/ai-advisory.jpg" alt="Alfred E. Williams Multi-Disciplinary Consulting Command Center Editorial Photograph" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block;">
           </div>
         </div>
 
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px; margin-bottom: 44px;">
+        <div class="about-practices-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px; margin-bottom: 44px;">
           
           <!-- Practice 1 -->
-          <div style="background-color: var(--bg-page); border: 1px solid var(--line-grid); border-top: 3px solid var(--accent-red); padding: 24px; border-radius: 12px;">
+          <div class="about-practice-card" style="background-color: var(--bg-page); border: 1px solid var(--line-grid); border-top: 3px solid var(--accent-red); padding: 24px; border-radius: 16px;">
             <div class="card-media" style="aspect-ratio: 16 / 9; overflow: hidden; border-radius: 8px; margin-bottom: 16px; border: 1px solid var(--line-grid);">
-              <img src="assets/illust-ai-team-sprint.jpg" alt="Corporate AI Training 2D Cartoon Illustration" style="width: 100%; height: 100%; object-fit: cover;">
+              <img src="assets/photos/ai-team-sprint.jpg" alt="Corporate AI Training Editorial Photograph" style="width: 100%; height: 100%; object-fit: cover;">
             </div>
             <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 12px;">
               <h3 style="font-family: var(--font-display); font-size: 1.25rem; font-weight: 700;">Corporate &amp; SME AI Training</h3>
               <span class="skill-badge badge-advanced">Workforce Upskilling</span>
             </div>
-            <p style="font-size: 0.9rem; color: var(--ink-muted); line-height: 1.6; margin-bottom: 16px;">
+            <p style="font-size: 1rem; color: var(--ink-muted); line-height: 1.6; margin-bottom: 16px;">
               Executive masterclasses and 2-week team accelerators training staff to automate daily tasks, draft proposals, and generate marketing assets using practical AI.
             </p>
             <div class="skill-tools-tags" style="margin-top: 0; padding-top: 12px;">
@@ -467,19 +502,19 @@
               <span class="skill-tool-tag">Marketing &amp; Ad Copy</span>
               <span class="skill-tool-tag">Corporate Prompt Playbooks</span>
             </div>
-            <a href="ai-training.html" class="card-link" style="margin-top: 16px; display: inline-flex; font-size: 0.85rem; font-weight: 600;">View Corporate AI Packages &amp; Pricing →</a>
+            <a href="ai-training.html" class="card-link" style="margin-top: 16px; display: inline-flex; font-size: 0.95rem; font-weight: 600;">View Corporate AI Packages &amp; Pricing →</a>
           </div>
 
           <!-- Practice 2 -->
-          <div style="background-color: var(--bg-page); border: 1px solid var(--line-grid); border-top: 3px solid var(--accent-red); padding: 24px; border-radius: 12px;">
+          <div class="about-practice-card" style="background-color: var(--bg-page); border: 1px solid var(--line-grid); border-top: 3px solid var(--accent-red); padding: 24px; border-radius: 16px;">
             <div class="card-media" style="aspect-ratio: 16 / 9; overflow: hidden; border-radius: 8px; margin-bottom: 16px; border: 1px solid var(--line-grid);">
-              <img src="assets/illust-web-architecture.png" alt="Full-Cycle Web Development 2D Cartoon Illustration" style="width: 100%; height: 100%; object-fit: cover;">
+              <img src="assets/photos/web-architecture.jpg" alt="Full-Cycle Web Development Editorial Photograph" style="width: 100%; height: 100%; object-fit: cover;">
             </div>
             <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 12px;">
               <h3 style="font-family: var(--font-display); font-size: 1.25rem; font-weight: 700;">Full-Cycle Web Development</h3>
               <span class="skill-badge badge-advanced">High-Speed Code</span>
             </div>
-            <p style="font-size: 0.9rem; color: var(--ink-muted); line-height: 1.6; margin-bottom: 16px;">
+            <p style="font-size: 1rem; color: var(--ink-muted); line-height: 1.6; margin-bottom: 16px;">
               Engineering sub-100ms web applications, high-converting e-commerce storefronts, and business landing pages with 100% code ownership and zero monthly plugin lock-in.
             </p>
             <div class="skill-tools-tags" style="margin-top: 0; padding-top: 12px;">
@@ -488,19 +523,19 @@
               <span class="skill-tool-tag">Paystack / Stripe Integration</span>
               <span class="skill-tool-tag">Sub-100ms Load Speed</span>
             </div>
-            <a href="web-development.html" class="card-link" style="margin-top: 16px; display: inline-flex; font-size: 0.85rem; font-weight: 600;">View Web Dev Packages &amp; Pricing →</a>
+            <a href="web-development.html" class="card-link" style="margin-top: 16px; display: inline-flex; font-size: 0.95rem; font-weight: 600;">View Web Dev Packages &amp; Pricing →</a>
           </div>
 
           <!-- Practice 3 -->
-          <div style="background-color: var(--bg-page); border: 1px solid var(--line-grid); border-top: 3px solid var(--accent-red); padding: 24px; border-radius: 12px;">
+          <div class="about-practice-card" style="background-color: var(--bg-page); border: 1px solid var(--line-grid); border-top: 3px solid var(--accent-red); padding: 24px; border-radius: 16px;">
             <div class="card-media" style="aspect-ratio: 16 / 9; overflow: hidden; border-radius: 8px; margin-bottom: 16px; border: 1px solid var(--line-grid);">
-              <img src="assets/illust-pitch-deck-presentation.png" alt="Business Writing &amp; Pitch Decks 2D Cartoon Illustration" style="width: 100%; height: 100%; object-fit: cover;">
+              <img src="assets/photos/pitch-deck.jpg" alt="Business Writing &amp; Pitch Decks Editorial Photograph" style="width: 100%; height: 100%; object-fit: cover;">
             </div>
             <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 12px;">
               <h3 style="font-family: var(--font-display); font-size: 1.25rem; font-weight: 700;">Business Writing &amp; Pitch Decks</h3>
               <span class="skill-badge badge-advanced">Written &amp; Designed</span>
             </div>
-            <p style="font-size: 0.9rem; color: var(--ink-muted); line-height: 1.6; margin-bottom: 16px;">
+            <p style="font-size: 1rem; color: var(--ink-muted); line-height: 1.6; margin-bottom: 16px;">
               Authoritative company profile documents, investor pitch decks, business proposals, and website copy that close six-figure commercial deals.
             </p>
             <div class="skill-tools-tags" style="margin-top: 0; padding-top: 12px;">
@@ -509,19 +544,19 @@
               <span class="skill-tool-tag">Business Proposals</span>
               <span class="skill-tool-tag">Website Copywriting</span>
             </div>
-            <a href="business-writing.html" class="card-link" style="margin-top: 16px; display: inline-flex; font-size: 0.85rem; font-weight: 600;">View Pitch Deck &amp; Writing Packages →</a>
+            <a href="business-writing.html" class="card-link" style="margin-top: 16px; display: inline-flex; font-size: 0.95rem; font-weight: 600;">View Pitch Deck &amp; Writing Packages →</a>
           </div>
 
           <!-- Practice 4 -->
-          <div style="background-color: var(--bg-page); border: 1px solid var(--line-grid); border-top: 3px solid var(--accent-red); padding: 24px; border-radius: 12px;">
+          <div class="about-practice-card" style="background-color: var(--bg-page); border: 1px solid var(--line-grid); border-top: 3px solid var(--accent-red); padding: 24px; border-radius: 16px;">
             <div class="card-media" style="aspect-ratio: 16 / 9; overflow: hidden; border-radius: 8px; margin-bottom: 16px; border: 1px solid var(--line-grid);">
-              <img src="assets/illust-career-executive-cv.jpg" alt="Career Writing &amp; Ghostwriting 2D Cartoon Illustration" style="width: 100%; height: 100%; object-fit: cover;">
+              <img src="assets/photos/career-cv.jpg" alt="Career Writing &amp; Ghostwriting Editorial Photograph" style="width: 100%; height: 100%; object-fit: cover;">
             </div>
             <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 12px;">
               <h3 style="font-family: var(--font-display); font-size: 1.25rem; font-weight: 700;">Career Writing &amp; Ghostwriting</h3>
               <span class="skill-badge badge-advanced">ATS &amp; Executive</span>
             </div>
-            <p style="font-size: 0.9rem; color: var(--ink-muted); line-height: 1.6; margin-bottom: 16px;">
+            <p style="font-size: 1rem; color: var(--ink-muted); line-height: 1.6; margin-bottom: 16px;">
               Executive CV/Resume restructuring, complete LinkedIn profile overhauls, cover letters, and monthly LinkedIn ghostwriting for CEOs and founders.
             </p>
             <div class="skill-tools-tags" style="margin-top: 0; padding-top: 12px;">
@@ -530,19 +565,19 @@
               <span class="skill-tool-tag">Executive Bios</span>
               <span class="skill-tool-tag">Founder Ghostwriting</span>
             </div>
-            <a href="editorial-writing.html" class="card-link" style="margin-top: 16px; display: inline-flex; font-size: 0.85rem; font-weight: 600;">View Editorial &amp; Career Packages →</a>
+            <a href="editorial-writing.html" class="card-link" style="margin-top: 16px; display: inline-flex; font-size: 0.95rem; font-weight: 600;">View Editorial &amp; Career Packages →</a>
           </div>
 
           <!-- Practice 5 -->
-          <div style="background-color: var(--bg-page); border: 1px solid var(--line-grid); border-top: 3px solid var(--accent-red); padding: 24px; border-radius: 12px;">
+          <div class="about-practice-card" style="background-color: var(--bg-page); border: 1px solid var(--line-grid); border-top: 3px solid var(--accent-red); padding: 24px; border-radius: 16px;">
             <div class="card-media" style="aspect-ratio: 16 / 9; overflow: hidden; border-radius: 8px; margin-bottom: 16px; border: 1px solid var(--line-grid);">
-              <img src="assets/illust-digital-growth.png" alt="Digital Marketing &amp; Retainers 2D Cartoon Illustration" style="width: 100%; height: 100%; object-fit: cover;">
+              <img src="assets/photos/digital-growth.jpg" alt="Digital Marketing &amp; Retainers Editorial Photograph" style="width: 100%; height: 100%; object-fit: cover;">
             </div>
             <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 12px;">
               <h3 style="font-family: var(--font-display); font-size: 1.25rem; font-weight: 700;">Digital Marketing &amp; Retainers</h3>
               <span class="skill-badge badge-advanced">Media &amp; Retainers</span>
             </div>
-            <p style="font-size: 0.9rem; color: var(--ink-muted); line-height: 1.6; margin-bottom: 16px;">
+            <p style="font-size: 1rem; color: var(--ink-muted); line-height: 1.6; margin-bottom: 16px;">
               Monthly social account management, paid ad funnels, high-retention video promo reels, and cross-channel growth retainers for modern brands.
             </p>
             <div class="skill-tools-tags" style="margin-top: 0; padding-top: 12px;">
@@ -551,19 +586,19 @@
               <span class="skill-tool-tag">Promo Video Packs</span>
               <span class="skill-tool-tag">Tri-Brand Growth Strategy</span>
             </div>
-            <a href="digital-marketing.html" class="card-link" style="margin-top: 16px; display: inline-flex; font-size: 0.85rem; font-weight: 600;">View Marketing &amp; Retainer Packages →</a>
+            <a href="digital-marketing.html" class="card-link" style="margin-top: 16px; display: inline-flex; font-size: 0.95rem; font-weight: 600;">View Marketing &amp; Retainer Packages →</a>
           </div>
 
           <!-- Practice 6 -->
-          <div style="background-color: var(--bg-page); border: 1px solid var(--line-grid); border-top: 3px solid var(--accent-red); padding: 24px; border-radius: 12px;">
+          <div class="about-practice-card" style="background-color: var(--bg-page); border: 1px solid var(--line-grid); border-top: 3px solid var(--accent-red); padding: 24px; border-radius: 16px;">
             <div class="card-media" style="aspect-ratio: 16 / 9; overflow: hidden; border-radius: 8px; margin-bottom: 16px; border: 1px solid var(--line-grid);">
-              <img src="assets/illust-prep-accelerator.jpg" alt="Skills Coaching &amp; Admissions 2D Cartoon Illustration" style="width: 100%; height: 100%; object-fit: cover;">
+              <img src="assets/photos/ielts-prep.jpg" alt="Skills Coaching &amp; Admissions Editorial Photograph" style="width: 100%; height: 100%; object-fit: cover;">
             </div>
             <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 12px;">
               <h3 style="font-family: var(--font-display); font-size: 1.25rem; font-weight: 700;">Skills Coaching &amp; Admissions</h3>
               <span class="skill-badge badge-advanced">90%+ Track Record</span>
             </div>
-            <p style="font-size: 0.9rem; color: var(--ink-muted); line-height: 1.6; margin-bottom: 16px;">
+            <p style="font-size: 1rem; color: var(--ink-muted); line-height: 1.6; margin-bottom: 16px;">
               Hands-on training across Web Development, Practical AI, Academic SOP Writing, and Standardized Tests (IELTS 8.5+, TOEFL, GRE, US Visa Prep).
             </p>
             <div class="skill-tools-tags" style="margin-top: 0; padding-top: 12px;">
@@ -572,14 +607,14 @@
               <span class="skill-tool-tag">SOP Admissions Coaching</span>
               <span class="skill-tool-tag">US F-1 Visa Simulation</span>
             </div>
-            <a href="training.html" class="card-link" style="margin-top: 16px; display: inline-flex; font-size: 0.85rem; font-weight: 600;">View Admissions &amp; Test Coaching →</a>
+            <a href="training.html" class="card-link" style="margin-top: 16px; display: inline-flex; font-size: 0.95rem; font-weight: 600;">View Admissions &amp; Test Coaching →</a>
           </div>
           </div>
 
         </div>
 
         <!-- Corporate Commission & Workshop Proposal Callout -->
-        <div class="cv-banner" style="background-color: var(--bg-page); border-color: rgba(212, 113, 59, 0.3);">
+        <div class="cv-banner" style="background-color: var(--bg-page); border-color: rgba(0, 88, 64, 0.3);">
           <div class="cv-banner-left">
             <div class="skill-category-label" style="color: var(--accent-ember);">ENTERPRISE ENGAGEMENTS &amp; PROPOSALS</div>
             <h4 class="cv-banner-title">Need a Tailored Corporate Training Proposal or Advisory Scope?</h4>
@@ -602,7 +637,7 @@
     <section id="critical-journal" data-session-title="Critical Journal" style="padding: 36px 0; border-top: 1px solid var(--line-grid); background-color: var(--bg-surface);">
       <div class="container" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 24px;">
         <div style="max-width: 65ch;">
-          <div class="eyebrow" style="margin-bottom: 8px;">EDITORIAL ATELIER // ESSAYS &amp; RESEARCH</div>
+          <div class="eyebrow" style="margin-bottom: 8px;">Essays &amp; Research</div>
           <h3 style="font-family: var(--font-display); font-size: 1.6rem; font-weight: 700; margin-bottom: 8px;">Explore Critical Investigations &amp; Methodologies</h3>
           <p style="color: var(--ink-muted); font-size: 0.95rem; line-height: 1.6;">Delve into my peer-grounded essays on macroeconomic data clarity, zero-bloat web architecture, African dramaturgy, and elite admissions rhetoric.</p>
         </div>
@@ -613,7 +648,7 @@
     </section>
 
     <!-- Call to Action -->
-    <section id="commission" data-session-title="Executive Inquiry" style="padding: 44px 0;">
+    <section id="commission" data-session-title="Executive Inquiry" style="padding: 56px 0; background-color: var(--bg-page);" data-st-03="18" data-st-mobile-resolution="10" data-st-spread="5" data-st-height="110px">
       <div class="container" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 24px;">
         <div>
           <h3 style="font-family: var(--font-display); font-size: 1.8rem; font-weight: 700;">Ready to discuss a project or executive engagement?</h3>
@@ -621,62 +656,73 @@
         </div>
         <div style="display: flex; gap: 14px; flex-wrap: wrap;">
           <a href="contact.html" class="btn btn-solid">Initiate Consultation →</a>
-          <a href="services.html" class="btn btn-outline">Explore Service Packages</a>
+          <a href="testimonials.html" class="btn btn-outline">Read Verified Testimonials</a>
         </div>
       </div>
     </section>
   </main>
 
   <!-- Global Footer -->
-  <footer id="terminal" data-session-title="Dispatch Terminal" class="site-footer">
+  <footer class="site-footer" id="terminal" data-st-01="reveal" data-st-y="110" data-st-opacity="0.35">
     <div class="container">
-      <div class="footer-grid">
+      <div class="ft-columns">
         <div>
-          <h2 class="footer-heading">
-            Let's build<br>something <em>worth</em><br>remembering.
-          </h2>
+          <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px;">
+            <span style="width: 38px; height: 38px; border-radius: 9999px; background: rgba(255,255,255,0.08); display: inline-flex; align-items: center; justify-content: center;">
+              <svg width="20" height="20" viewBox="0 0 48 48" fill="none"><path d="M10 34L17.5 14L24 27L30.5 14L38 34" stroke="#F9F9F9" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="12" r="3" fill="#E7FF25"/></svg>
+            </span>
+            <span style="font-family: var(--font-display); font-size: 1.05rem; font-weight: 500;">Alfred E. Williams</span>
+          </div>
+          <div class="ft-brand-tag">
+            Web Architect · Corporate AI Trainer<br>
+            © 2026 · Lagos, Nigeria / Worldwide
+          </div>
         </div>
-        <div class="footer-contacts">
-          <button class="contact-row-btn" data-copy-email="officialwilliamsae@gmail.com" aria-label="Copy email address to clipboard">
-            <span style="display: flex; align-items: center; gap: 12px;">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M4 4l8 8 8-8"/></svg>
-              <span style="font-weight: 500;">officialwilliamsae@gmail.com</span>
-            </span>
-            <span style="font-size: 0.72rem; color: var(--accent-red); text-transform: uppercase; font-weight: 700; letter-spacing: 0.08em;">Click to Copy</span>
+        <div>
+          <div class="ft-col-label">Navigate</div>
+          <ul class="ft-links">
+            <li><a href="works.html">Works</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="brands.html">Brands</a></li>
+            <li><a href="training.html">Training</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+            <li><a href="blog.html">Blog &amp; Essays</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="ft-col-label">Connect</div>
+          <ul class="ft-links">
+            <li><a href="https://linkedin.com/in/williams-e-alfred/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+            <li><a href="https://www.instagram.com/officialwilliamsae/" target="_blank" rel="noopener">Instagram ↗</a></li>
+            <li><a href="https://wa.me/2348176939974" target="_blank" rel="noopener">WhatsApp ↗</a></li>
+            <li><a href="https://twol101.wordpress.com/" target="_blank" rel="noopener">TWOL Journal ↗</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="ft-col-label">Contact</div>
+          <button type="button" class="ft-contact-email" data-copy-email="officialwilliamsae@gmail.com" aria-label="Copy email address">
+            <span>officialwilliamsae@gmail.com</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" opacity="0.6"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
           </button>
-
-          <a href="tel:+2348176939974" class="contact-row-btn">
-            <span style="display: flex; align-items: center; gap: 12px;">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.8 19.8 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.8 19.8 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.13.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0122 16.92z"/></svg>
-              <span>+234 817 693 9974</span>
-            </span>
-            <span style="font-size: 0.72rem; color: #9CA3AF;">Call Direct</span>
-          </a>
-
-          <a href="https://linkedin.com/in/williams-e-alfred/" target="_blank" rel="noopener" class="contact-row-btn">
-            <span style="display: flex; align-items: center; gap: 12px;">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-              <span>linkedin.com/in/williams-e-alfred</span>
-            </span>
-            <span style="font-size: 0.72rem; color: #9CA3AF;">Connect ↗</span>
-          </a>
+          <a href="tel:+2348176939974" class="ft-contact-phone">+234 817 693 9974</a>
+          <a href="contact.html#book-call" class="btn btn-lime btn-sm">Schedule a Strategy Call →</a>
         </div>
       </div>
-      <div class="monumental-wordmark" aria-hidden="true">WILLIAMS.</div>
-      
-      <!-- Footer Sub-Bar with Privacy & Terms Links -->
       <div class="footer-sub-bar">
-        <span>© 2026 Alfred E. Williams. All rights reserved.</span>
         <span>
           <a href="privacy.html" class="footer-legal-link">Privacy Policy</a>
-          <span style="opacity: 0.3; margin: 0 8px;">/</span>
+          <span style="opacity: 0.35; margin: 0 10px;">·</span>
           <a href="terms.html" class="footer-legal-link">Terms of Usage</a>
         </span>
-        <span>Lagos, Nigeria · Operating Across London, New York &amp; Tokyo</span>
+        <button type="button" class="ft-back-top">Back to top ↑</button>
       </div>
+      <div class="monumental-wordmark" data-word="williams." aria-hidden="true">williams.</div>
     </div>
   </footer>
 
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.14/dist/ScrollTrigger.min.js"></script>
   <script src="js/components.js"></script>
 </body>
 </html>

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -40,7 +40,7 @@
     .track-feature-card:hover {
       border-color: var(--accent-red);
       transform: translateY(-4px);
-      box-shadow: 0 16px 36px rgba(229, 46, 46, 0.1);
+      box-shadow: 0 16px 36px rgba(0, 88, 64, 0.1);
     }
     .track-card-media {
       width: 100%;
@@ -94,7 +94,7 @@
     .pricing-card-creative.featured {
       border-color: var(--accent-red);
       background-color: var(--bg-surface-elevated);
-      box-shadow: 0 12px 36px rgba(229, 46, 46, 0.14);
+      box-shadow: 0 12px 36px rgba(0, 88, 64, 0.14);
     }
     .feature-list {
       list-style: none;
@@ -108,7 +108,7 @@
       display: flex;
       align-items: flex-start;
       gap: 10px;
-      font-size: 0.92rem;
+      font-size: 1.02rem;
       line-height: 1.5;
       color: var(--ink-primary);
     }
@@ -190,124 +190,166 @@
   </div>
 
   <div class="scroll-progress-bar" id="progressBar"></div>
-  <div class="cursor-dot"></div>
-  <div class="cursor-ring"></div>
-
   <!-- Global Header -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="index.html" class="brandmark">
-        <span class="status-dot" title="Accepting design mentorship students"></span>
-        <span>Alfred <strong>E. Williams</strong></span>
+  <header class="site-header atlas-nav">
+    <div class="atlas-nav-bar">
+      <a href="index.html" class="nb-brand-circle" aria-label="Alfred E. Williams — Home">
+        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M10 34L17.5 14L24 27L30.5 14L38 34" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="24" cy="12" r="2.8" fill="#E7FF25"/>
+        </svg>
       </a>
-
-      <!-- Primary Navigation -->
-      <nav aria-label="Primary Navigation">
-        <ul class="nav-menu">
-          <li><a href="index.html" class="nav-link">Home</a></li>
-          <li><a href="works.html" class="nav-link">Works</a></li>
-          <li><a href="brands.html" class="nav-link">Brands &amp; Social</a></li>
-          <li class="nav-item-dropdown">
-            <a href="about.html" class="nav-link nav-link-dropdown" aria-expanded="false" aria-haspopup="true">
-              <span>About</span>
-              <svg class="dropdown-arrow" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
-            </a>
-            <div class="nav-dropdown-menu" role="menu">
-              <a href="about.html" class="nav-dropdown-item" role="menuitem">
-                <span class="dropdown-item-title">About Me</span>
-                <span class="dropdown-item-desc">Track record, speaking &amp; research</span>
+      <span class="nb-neck" aria-hidden="true"></span>
+      <div class="nb-nav-pill">
+        <nav aria-label="Primary Navigation">
+          <ul class="nav-menu">
+            <li><a href="index.html" class="nav-link"><svg class="nav-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"/></svg><span>Home</span></a></li>
+            <li><a href="works.html" class="nav-link"><svg class="nav-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>Works</span></a></li>
+            <li class="nav-item-dropdown">
+              <a href="services.html" class="nav-link nav-link-dropdown" aria-expanded="false" aria-haspopup="true">
+                <svg class="nav-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg><span>Services</span>
+                <svg class="dropdown-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
               </a>
-              <a href="blog.html" class="nav-dropdown-item" role="menuitem">
-                <span class="dropdown-item-title">Blog &amp; Essays</span>
-                <span class="dropdown-item-desc">Critical commentary &amp; insights</span>
+              <div class="nav-dropdown-menu" role="menu">
+                <a href="services.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dd-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></span>
+                  <span class="nav-dd-text">
+                    <span class="dropdown-item-title">All Services Overview</span>
+                    <span class="dropdown-item-desc">Consulting suites &amp; transparent pricing</span>
+                  </span>
+                </a>
+                <a href="ai-training.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dd-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/><circle cx="12" cy="12" r="3"/></svg></span>
+                  <span class="nav-dd-text">
+                    <span class="dropdown-item-title">Corporate AI Training</span>
+                    <span class="dropdown-item-desc">Workforce acceleration &amp; playbooks</span>
+                  </span>
+                </a>
+                <a href="web-development.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dd-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span>
+                  <span class="nav-dd-text">
+                    <span class="dropdown-item-title">Web &amp; App Development</span>
+                    <span class="dropdown-item-desc">Sub-100ms lightweight web platforms</span>
+                  </span>
+                </a>
+                <a href="business-writing.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dd-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg></span>
+                  <span class="nav-dd-text">
+                    <span class="dropdown-item-title">Business Writing &amp; Decks</span>
+                    <span class="dropdown-item-desc">Company profiles &amp; investor pitch decks</span>
+                  </span>
+                </a>
+                <a href="editorial-writing.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dd-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></span>
+                  <span class="nav-dd-text">
+                    <span class="dropdown-item-title">Editorial &amp; AI Humanizing</span>
+                    <span class="dropdown-item-desc">Manuscript polish, novels &amp; executive CVs</span>
+                  </span>
+                </a>
+                <a href="digital-marketing.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dd-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></span>
+                  <span class="nav-dd-text">
+                    <span class="dropdown-item-title">Digital Marketing &amp; Retainers</span>
+                    <span class="dropdown-item-desc">Social media, video reels &amp; web care</span>
+                  </span>
+                </a>
+              </div>
+            </li>
+            <li><a href="brands.html" class="nav-link"><svg class="nav-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l18-5v12L3 13v-2z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg><span>Brands</span></a></li>
+            <li class="nav-item-dropdown">
+              <a href="training.html" class="nav-link nav-link-dropdown active" aria-expanded="false" aria-haspopup="true">
+                <svg class="nav-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 2 3 3 6 3s6-1 6-3v-5"/></svg><span>Training</span>
+                <svg class="dropdown-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
               </a>
-            </div>
-          </li>
-          <!-- Services with Dropdown -->
-          <li class="nav-item-dropdown">
-            <a href="services.html" class="nav-link nav-link-dropdown" aria-expanded="false" aria-haspopup="true">
-              <span>Services</span>
-              <svg class="dropdown-arrow" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
-            </a>
-            <div class="nav-dropdown-menu" role="menu">
-              <a href="services.html" class="nav-dropdown-item" role="menuitem">
-                <span class="dropdown-item-title">All Services Overview</span>
-                <span class="dropdown-item-desc">Consulting suites &amp; master price matrix</span>
+              <div class="nav-dropdown-menu" role="menu">
+                <a href="training.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dd-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 2 3 3 6 3s6-1 6-3v-5"/></svg></span>
+                  <span class="nav-dd-text">
+                    <span class="dropdown-item-title">All Training Programs</span>
+                    <span class="dropdown-item-desc">Academy curriculum &amp; coaching cohorts</span>
+                  </span>
+                </a>
+                <a href="ai-training.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dd-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/><circle cx="12" cy="12" r="3"/></svg></span>
+                  <span class="nav-dd-text">
+                    <span class="dropdown-item-title">Corporate AI Training</span>
+                    <span class="dropdown-item-desc">Workforce acceleration &amp; SOPs</span>
+                  </span>
+                </a>
+                <a href="ai-design-training.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dd-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="13.5" cy="6.5" r="1.5"/><circle cx="17.5" cy="10.5" r="1.5"/><circle cx="8.5" cy="7.5" r="1.5"/><circle cx="6.5" cy="12.5" r="1.5"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.9 0 1.6-.7 1.6-1.6 0-.4-.2-.8-.4-1.1-.3-.3-.4-.7-.4-1.1 0-.9.7-1.6 1.6-1.6h2c3 0 5.6-2.5 5.6-5.6C22 6 17.5 2 12 2z"/></svg></span>
+                  <span class="nav-dd-text">
+                    <span class="dropdown-item-title">AI for Design, Web &amp; Motion</span>
+                    <span class="dropdown-item-desc">Build sites, apps &amp; graphics with AI</span>
+                  </span>
+                </a>
+                <a href="ielts-prep.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dd-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
+                  <span class="nav-dd-text">
+                    <span class="dropdown-item-title">IELTS 8.5+ &amp; CELPIP Prep</span>
+                    <span class="dropdown-item-desc">Diagnostic assessment &amp; visa prep</span>
+                  </span>
+                </a>
+              </div>
+            </li>
+            <li class="nav-item-dropdown">
+              <a href="about.html" class="nav-link nav-link-dropdown" aria-expanded="false" aria-haspopup="true">
+                <svg class="nav-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 5-6 8-6s6.5 2 8 6"/></svg><span>About</span>
+                <svg class="dropdown-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
               </a>
-              <a href="ai-training.html" class="nav-dropdown-item" role="menuitem">
-                <span class="dropdown-item-title">Corporate AI Training ↗</span>
-                <span class="dropdown-item-desc">Workforce acceleration &amp; playbooks</span>
-              </a>
-              <a href="web-development.html" class="nav-dropdown-item" role="menuitem">
-                <span class="dropdown-item-title">Web &amp; App Development ↗</span>
-                <span class="dropdown-item-desc">Sub-100ms lightweight web platforms</span>
-              </a>
-              <a href="business-writing.html" class="nav-dropdown-item" role="menuitem">
-                <span class="dropdown-item-title">Business Writing &amp; Decks ↗</span>
-                <span class="dropdown-item-desc">Company profiles &amp; investor pitch decks</span>
-              </a>
-              <a href="editorial-writing.html" class="nav-dropdown-item" role="menuitem">
-                <span class="dropdown-item-title">Editorial &amp; AI Humanizing ↗</span>
-                <span class="dropdown-item-desc">Manuscript polish, novels &amp; executive CVs</span>
-              </a>
-              <a href="digital-marketing.html" class="nav-dropdown-item" role="menuitem">
-                <span class="dropdown-item-title">Digital Marketing &amp; Retainers ↗</span>
-                <span class="dropdown-item-desc">Social media, video reels &amp; web management</span>
-              </a>
-            </div>
-          </li>
-          <!-- Training Dropdown -->
-          <li class="nav-item-dropdown">
-            <a href="training.html" class="nav-link nav-link-dropdown active" aria-expanded="false" aria-haspopup="true">
-              <span>Training</span>
-              <svg class="dropdown-arrow" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
-            </a>
-            <div class="nav-dropdown-menu" role="menu">
-              <a href="ai-training.html" class="nav-dropdown-item" role="menuitem">
-                <span class="dropdown-item-title">Corporate AI Training ↗</span>
-                <span class="dropdown-item-desc">Workforce acceleration &amp; SOPs</span>
-              </a>
-              <a href="ai-design-training.html" class="nav-dropdown-item active" role="menuitem">
-                <span class="dropdown-item-title">AI for Design, Web &amp; Motion ↗</span>
-                <span class="dropdown-item-desc">Build sites, apps &amp; graphics with AI</span>
-              </a>
-              <a href="ielts-prep.html" class="nav-dropdown-item" role="menuitem">
-                <span class="dropdown-item-title">IELTS 8.5+ &amp; Test Prep ↗</span>
-                <span class="dropdown-item-desc">Diagnostic assessment &amp; visa prep</span>
-              </a>
-              <a href="training.html" class="nav-dropdown-item" role="menuitem">
-                <span class="dropdown-item-title">All Training Programs</span>
-                <span class="dropdown-item-desc">Full academy curriculum &amp; cohorts</span>
-              </a>
-            </div>
-          </li>
-          <li><a href="contact.html" class="nav-link">Contact</a></li>
-        </ul>
-      </nav>
-
-      <!-- Header Actions -->
-      <div class="header-actions">
-        <a href="#enrollment" class="btn btn-sm btn-solid header-cta-btn" style="padding: 7px 18px; font-size: 0.82rem;">Enroll Now →</a>
-        <button class="theme-toggle-btn" aria-label="Toggle theme">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg> Dark
-        </button>
-        <button class="menu-trigger-btn directory-trigger-btn" aria-label="Open menu directory">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+              <div class="nav-dropdown-menu" role="menu">
+                <a href="about.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dd-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 5-6 8-6s6.5 2 8 6"/></svg></span>
+                  <span class="nav-dd-text">
+                    <span class="dropdown-item-title">About Me</span>
+                    <span class="dropdown-item-desc">Biography, speaking &amp; field research</span>
+                  </span>
+                </a>
+                <a href="testimonials.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dd-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span>
+                  <span class="nav-dd-text">
+                    <span class="dropdown-item-title">Testimonials</span>
+                    <span class="dropdown-item-desc">Verified LinkedIn recommendations</span>
+                  </span>
+                </a>
+                <a href="blog.html" class="nav-dropdown-item" role="menuitem">
+                  <span class="nav-dd-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
+                  <span class="nav-dd-text">
+                    <span class="dropdown-item-title">Blog &amp; Essays</span>
+                    <span class="dropdown-item-desc">Critical commentary, data &amp; culture</span>
+                  </span>
+                </a>
+              </div>
+            </li>
+            <li><a href="contact.html" class="nav-link"><svg class="nav-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="M4 4l8 8 8-8"/></svg><span>Contact</span></a></li>
+          </ul>
+        </nav>
+        <button type="button" class="nb-menu-btn" aria-label="Open menu">
           <span>Menu</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
         </button>
       </div>
+      <span class="nb-neck" aria-hidden="true"></span>
+      <div class="nb-cta-pill">
+        <a href="contact.html#book-call" class="nb-cta-link">Let's Talk</a>
+        <a href="contact.html#book-call" class="nb-cta-arrow" aria-label="Book a strategy call">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+      <span class="nb-neck" aria-hidden="true"></span>
+      <button type="button" class="nb-theme-circle" aria-label="Toggle color theme" title="Toggle light/dark mode"></button>
     </div>
   </header>
 
   <main>
     <!-- HERO SECTION -->
-    <section style="padding: 64px 0 40px; border-bottom: 1px solid var(--line-grid);">
+    <section style="padding: 64px 0 40px; border-bottom: 1px solid var(--line-grid);" data-st-01="parallax" data-st-y="120" data-st-opacity="0.16">
       <div class="container">
         
         <div style="margin-bottom: 24px;">
-          <div style="display: inline-flex; align-items: center; gap: 10px; padding: 6px 14px; background: rgba(229, 46, 46, 0.08); border: 1px solid var(--accent-red); border-radius: 9999px;">
+          <div style="display: inline-flex; align-items: center; gap: 10px; padding: 6px 14px; background: rgba(0, 88, 64, 0.08); border: 1px solid var(--accent-red); border-radius: 9999px;">
             <span class="status-dot"></span>
-            <span style="font-family: var(--font-mono); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent-red); font-weight: 700;">
+            <span style="font-family: var(--font-mono); font-size: 0.96rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent-red); font-weight: 700;">
               AI-POWERED CREATIVE ENGINEERING · 1-ON-1 &amp; SPRINT COHORTS
             </span>
           </div>
@@ -340,58 +382,57 @@
               <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 16px; border-top: 1px solid var(--line-grid); padding-top: 24px;">
                 <div>
                   <strong style="display: block; font-family: var(--font-display); font-size: 1.7rem; font-weight: 800; color: var(--accent-red);">10x Speed</strong>
-                  <span style="font-size: 0.82rem; color: var(--ink-muted);">From idea to live URL</span>
+                  <span style="font-size: 1.02rem; color: var(--ink-muted);">From idea to live URL</span>
                 </div>
                 <div>
                   <strong style="display: block; font-family: var(--font-display); font-size: 1.7rem; font-weight: 800; color: var(--accent-red);">4 Pillars</strong>
-                  <span style="font-size: 0.82rem; color: var(--ink-muted);">Web, App, Graphics &amp; Video</span>
+                  <span style="font-size: 1.02rem; color: var(--ink-muted);">Web, App, Graphics &amp; Video</span>
                 </div>
                 <div>
                   <strong style="display: block; font-family: var(--font-display); font-size: 1.7rem; font-weight: 800; color: var(--accent-red);">1-on-1 Focus</strong>
-                  <span style="font-size: 0.82rem; color: var(--ink-muted);">Live code &amp; design reviews</span>
+                  <span style="font-size: 1.02rem; color: var(--ink-muted);">Live code &amp; design reviews</span>
                 </div>
                 <div>
                   <strong style="display: block; font-family: var(--font-display); font-size: 1.7rem; font-weight: 800; color: var(--accent-red);">₦ &amp; $ Invoicing</strong>
-                  <span style="font-size: 0.82rem; color: var(--ink-muted);">Flexible local &amp; global</span>
+                  <span style="font-size: 1.02rem; color: var(--ink-muted);">Flexible local &amp; global</span>
                 </div>
               </div>
             </div>
 
-            <!-- Floating 2D Interactive Preview Card -->
-            <div class="anim-float" style="background: linear-gradient(145deg, rgba(25,25,25,0.95), rgba(15,15,15,0.95)); border: 1px solid var(--accent-red); border-radius: 16px; padding: 28px; box-shadow: 0 20px 50px rgba(229, 46, 46, 0.18);">
-              <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--line-grid); padding-bottom: 14px; margin-bottom: 20px;">
-                <div style="display: flex; align-items: center; gap: 8px;">
-                  <span style="width: 10px; height: 10px; border-radius: 50%; background: #EF4444;"></span>
-                  <span style="width: 10px; height: 10px; border-radius: 50%; background: #F59E0B;"></span>
-                  <span style="width: 10px; height: 10px; border-radius: 50%; background: #10B981;"></span>
-                  <span style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--ink-muted); margin-left: 8px;">AI_CREATIVE_PIPELINE.SYS</span>
+            <!-- High-Contrast Obsidian Terminal Card (Crisp in BOTH Light & Dark Modes) -->
+            <div class="anim-float atlas-terminal-card" aria-label="AI Creative Pipeline Preview">
+              <div class="atc-header">
+                <div class="atc-dots">
+                  <span class="atc-dot" style="background: #EF4444;"></span>
+                  <span class="atc-dot" style="background: #F59E0B;"></span>
+                  <span class="atc-dot" style="background: #10B981;"></span>
+                  <span class="atc-filename">AI_CREATIVE_PIPELINE.SYS</span>
                 </div>
-                <span style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--accent-red); font-weight: 700;">PROMPT-TO-LIVE</span>
+                <span class="atc-badge">PROMPT-TO-LIVE</span>
               </div>
 
-              <!-- Terminal Simulation -->
-              <div style="font-family: var(--font-mono); font-size: 0.82rem; line-height: 1.7; color: var(--ink-primary); display: flex; flex-direction: column; gap: 10px;">
-                <div style="display: flex; gap: 10px; align-items: flex-start;">
-                  <span style="color: var(--accent-red); font-weight: 700;">&gt;</span>
+              <div class="atc-body">
+                <div class="atc-line">
+                  <span class="atc-prompt">&gt;</span>
                   <span><strong>AI Web Dev:</strong> "Build high-conversion editorial landing page with dark mode, semantic HTML &amp; CSS grid tokens."</span>
                 </div>
-                <div style="padding: 10px 14px; background: rgba(229, 46, 46, 0.08); border-radius: 8px; border-left: 3px solid var(--accent-red); font-size: 0.78rem;">
+                <div class="atc-callout">
                   ⚡ <em>Claude Code / Cursor Engine synthesized 480 lines clean CSS + vanilla JS in 18s.</em>
                 </div>
 
-                <div style="display: flex; gap: 10px; align-items: flex-start; margin-top: 6px;">
-                  <span style="color: var(--accent-red); font-weight: 700;">&gt;</span>
+                <div class="atc-line">
+                  <span class="atc-prompt">&gt;</span>
                   <span><strong>AI Graphics:</strong> Midjourney v6 vector branding prompt + Vectorizer AI clean SVG asset output.</span>
                 </div>
 
-                <div style="display: flex; gap: 10px; align-items: flex-start; margin-top: 6px;">
-                  <span style="color: var(--accent-red); font-weight: 700;">&gt;</span>
+                <div class="atc-line">
+                  <span class="atc-prompt">&gt;</span>
                   <span><strong>AI Motion Video:</strong> Runway Gen-3 + Kling 1080p cinematic product reel with animated typography.</span>
                 </div>
 
-                <div style="margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--line-grid); display: flex; justify-content: space-between; align-items: center;">
-                  <span style="color: #10B981; font-size: 0.78rem; font-weight: 700;">● STATUS: PRODUCTION READY</span>
-                  <a href="#enrollment" class="btn btn-sm btn-solid" style="padding: 5px 14px; font-size: 0.75rem;">Join Mentorship →</a>
+                <div class="atc-footer">
+                  <span class="atc-status">● STATUS: PRODUCTION READY</span>
+                  <a href="#enrollment" class="atc-cta">Join Mentorship →</a>
                 </div>
               </div>
             </div>
@@ -403,7 +444,7 @@
     </section>
 
     <!-- SECTION: THE OLD WAY VS THE AI-POWERED DESIGN WAY -->
-    <section style="padding: 64px 0; border-bottom: 1px solid var(--line-grid);">
+    <section style="padding: 64px 0; border-bottom: 1px solid var(--line-grid);" data-st-03="20" data-st-mobile-resolution="10" data-st-spread="5" data-st-height="125px">
       <div class="container">
         
         <div class="section-header" style="max-width: 760px; margin-bottom: 36px;">
@@ -425,7 +466,7 @@
                 The Outdated Bootcamp Approach
               </h3>
             </div>
-            <ul style="list-style: none; padding: 0; display: flex; flex-direction: column; gap: 14px; font-size: 0.92rem; color: var(--ink-muted);">
+            <ul style="list-style: none; padding: 0; display: flex; flex-direction: column; gap: 14px; font-size: 1.02rem; color: var(--ink-muted);">
               <li style="display: flex; gap: 10px;">❌ <strong>6 to 12 months</strong> memorizing repetitive boilerplate syntax that AI writes in 3 seconds.</li>
               <li style="display: flex; gap: 10px;">❌ <strong>Weeks spent drawing basic UI wireframes</strong> from scratch without AI design system accelerators.</li>
               <li style="display: flex; gap: 10px;">❌ <strong>No video or motion skills</strong>: unable to produce social reels or motion graphics for paying clients.</li>
@@ -435,14 +476,14 @@
           </div>
 
           <!-- The Alfred Williams AI-First Way -->
-          <div style="background-color: var(--bg-surface-elevated); border: 1px solid var(--accent-red); border-radius: 12px; padding: 32px; box-shadow: 0 12px 32px rgba(229, 46, 46, 0.1);">
+          <div style="background-color: var(--bg-surface-elevated); border: 1px solid var(--accent-red); border-radius: 12px; padding: 32px; box-shadow: 0 12px 32px rgba(0, 88, 64, 0.1);">
             <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 16px;">
               <span style="width: 12px; height: 12px; border-radius: 50%; background: #10B981;"></span>
               <h3 style="font-family: var(--font-display); font-size: 1.3rem; font-weight: 700; color: var(--ink-primary);">
                 The AI-Powered Creative Architect Way
               </h3>
             </div>
-            <ul style="list-style: none; padding: 0; display: flex; flex-direction: column; gap: 14px; font-size: 0.92rem; color: var(--ink-primary);">
+            <ul style="list-style: none; padding: 0; display: flex; flex-direction: column; gap: 14px; font-size: 1.02rem; color: var(--ink-primary);">
               <li style="display: flex; gap: 10px;">✓ <strong>Conceive &amp; ship complete web apps in 48 hours</strong> using Claude Code, Cursor, and v0.</li>
               <li style="display: flex; gap: 10px;">✓ <strong>Design interactive mobile app prototypes</strong> in Figma using AI generators &amp; component libraries.</li>
               <li style="display: flex; gap: 10px;">✓ <strong>Produce high-ticket brand identities &amp; vectors</strong> with Midjourney v6 + Vectorizer AI pipelines.</li>
@@ -456,7 +497,7 @@
     </section>
 
     <!-- SECTION: THE 4 CREATIVE MODULES -->
-    <section id="creative-modules" style="padding: 64px 0; border-bottom: 1px solid var(--line-grid);">
+    <section id="creative-modules" style="padding: 64px 0; border-bottom: 1px solid var(--line-grid);" data-st-03="20" data-st-mobile-resolution="10" data-st-spread="5" data-st-height="125px">
       <div class="container">
         
         <div class="section-header" style="max-width: 760px; margin-bottom: 36px;">
@@ -474,7 +515,7 @@
           <!-- MODULE 01: AI FOR WEB DESIGN & FRONTEND DEV -->
           <div class="track-feature-card">
             <div class="track-card-media">
-              <img src="assets/illust-creator-desk-workspace.png" alt="AI Web Design and Development" loading="lazy">
+              <img src="assets/photos/creator-desk.jpg" alt="AI Web Design and Development" loading="lazy">
             </div>
             <div class="track-card-body">
               <div>
@@ -482,11 +523,11 @@
                 <h3 style="font-family: var(--font-display); font-size: 1.45rem; font-weight: 700; margin: 12px 0 8px;">
                   AI for Web Design &amp; Frontend Development
                 </h3>
-                <p style="font-size: 0.9rem; color: var(--ink-muted); line-height: 1.6; margin-bottom: 20px;">
+                <p style="font-size: 1rem; color: var(--ink-muted); line-height: 1.6; margin-bottom: 20px;">
                   Learn how to direct AI pair programmers (Claude Code, Cursor, v0 by Vercel) to write pristine, semantic HTML5, modern vanilla CSS, responsive layouts, and interactive JavaScript without messy dependencies.
                 </p>
 
-                <ul style="list-style: none; padding: 0; font-size: 0.88rem; color: var(--ink-primary); display: flex; flex-direction: column; gap: 10px;">
+                <ul style="list-style: none; padding: 0; font-size: 0.98rem; color: var(--ink-primary); display: flex; flex-direction: column; gap: 10px;">
                   <li>✓ Prompt engineering for pixel-perfect frontend layouts and design systems</li>
                   <li>✓ Debugging code errors, CSS grid bugs, and mobile responsiveness with AI</li>
                   <li>✓ Version control with Git, GitHub, and continuous deployment on Vercel</li>
@@ -494,7 +535,7 @@
                 </ul>
               </div>
 
-              <div style="margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--line-grid); font-family: var(--font-mono); font-size: 0.8rem; color: var(--accent-red); font-weight: 700;">
+              <div style="margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--line-grid); font-family: var(--font-mono); font-size: 1rem; color: var(--accent-red); font-weight: 700;">
                 Stack: Claude Code · Cursor · v0 · Semantic HTML/CSS · Vercel
               </div>
             </div>
@@ -503,7 +544,7 @@
           <!-- MODULE 02: AI FOR APP DESIGN & PROTOTYPING -->
           <div class="track-feature-card">
             <div class="track-card-media">
-              <img src="assets/illust-sprint-mvp.png" alt="AI App Design and Prototyping" loading="lazy">
+              <img src="assets/photos/web-mvp.jpg" alt="AI App Design and Prototyping" loading="lazy">
             </div>
             <div class="track-card-body">
               <div>
@@ -511,11 +552,11 @@
                 <h3 style="font-family: var(--font-display); font-size: 1.45rem; font-weight: 700; margin: 12px 0 8px;">
                   AI for App Design &amp; Architecture
                 </h3>
-                <p style="font-size: 0.9rem; color: var(--ink-muted); line-height: 1.6; margin-bottom: 20px;">
+                <p style="font-size: 1rem; color: var(--ink-muted); line-height: 1.6; margin-bottom: 20px;">
                   Transform rough app ideas into interactive, clickable Figma prototypes and functional mobile app shells in days. Master user journey mapping, design token systems, and rapid MVP scoping with AI assistance.
                 </p>
 
-                <ul style="list-style: none; padding: 0; font-size: 0.88rem; color: var(--ink-primary); display: flex; flex-direction: column; gap: 10px;">
+                <ul style="list-style: none; padding: 0; font-size: 0.98rem; color: var(--ink-primary); display: flex; flex-direction: column; gap: 10px;">
                   <li>✓ Generating user flows, wireframes, and UI design systems in Figma using AI</li>
                   <li>✓ Prompting LLMs for full app logic, state management, and API architectures</li>
                   <li>✓ Scaffolding React Native and Flutter mobile components with AI pair tools</li>
@@ -523,7 +564,7 @@
                 </ul>
               </div>
 
-              <div style="margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--line-grid); font-family: var(--font-mono); font-size: 0.8rem; color: var(--accent-red); font-weight: 700;">
+              <div style="margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--line-grid); font-family: var(--font-mono); font-size: 1rem; color: var(--accent-red); font-weight: 700;">
                 Stack: Figma AI · UI Component Tokens · Mobile UX · MVP Scaffolding
               </div>
             </div>
@@ -532,7 +573,7 @@
           <!-- MODULE 03: AI FOR GRAPHIC DESIGN & BRANDING -->
           <div class="track-feature-card">
             <div class="track-card-media">
-              <img src="assets/illust-brand-identity.jpg" alt="AI Graphic Design and Branding" loading="lazy">
+              <img src="assets/photos/brand-strategy.jpg" alt="AI Graphic Design and Branding" loading="lazy">
             </div>
             <div class="track-card-body">
               <div>
@@ -540,11 +581,11 @@
                 <h3 style="font-family: var(--font-display); font-size: 1.45rem; font-weight: 700; margin: 12px 0 8px;">
                   AI for Graphic Design &amp; Visual Identity
                 </h3>
-                <p style="font-size: 0.9rem; color: var(--ink-muted); line-height: 1.6; margin-bottom: 20px;">
+                <p style="font-size: 1rem; color: var(--ink-muted); line-height: 1.6; margin-bottom: 20px;">
                   Stop wrestling with random AI image outputs. Master advanced prompt parameters in Midjourney v6, style references, aspect ratios, and clean vector conversion for high-end corporate logos, marketing creatives, and social ads.
                 </p>
 
-                <ul style="list-style: none; padding: 0; font-size: 0.88rem; color: var(--ink-primary); display: flex; flex-direction: column; gap: 10px;">
+                <ul style="list-style: none; padding: 0; font-size: 0.98rem; color: var(--ink-primary); display: flex; flex-direction: column; gap: 10px;">
                   <li>✓ Consistent character generation, color harmony, and aesthetic coherence</li>
                   <li>✓ Converting AI raster images into scalable, editable SVGs with Vectorizer AI</li>
                   <li>✓ Designing complete corporate brand identity guidelines and pitch decks</li>
@@ -552,7 +593,7 @@
                 </ul>
               </div>
 
-              <div style="margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--line-grid); font-family: var(--font-mono); font-size: 0.8rem; color: var(--accent-red); font-weight: 700;">
+              <div style="margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--line-grid); font-family: var(--font-mono); font-size: 1rem; color: var(--accent-red); font-weight: 700;">
                 Stack: Midjourney v6 · Vectorizer AI · Illustrator · Clean SVG Assets
               </div>
             </div>
@@ -561,7 +602,7 @@
           <!-- MODULE 04: AI FOR MOTION DESIGN & VIDEO REELS -->
           <div class="track-feature-card">
             <div class="track-card-media">
-              <img src="assets/illust-video-cutdown.jpg" alt="AI Motion Design and Video Reels" loading="lazy">
+              <img src="assets/photos/video-production.jpg" alt="AI Motion Design and Video Reels" loading="lazy">
             </div>
             <div class="track-card-body">
               <div>
@@ -569,11 +610,11 @@
                 <h3 style="font-family: var(--font-display); font-size: 1.45rem; font-weight: 700; margin: 12px 0 8px;">
                   AI for Motion Design &amp; Video Reels
                 </h3>
-                <p style="font-size: 0.9rem; color: var(--ink-muted); line-height: 1.6; margin-bottom: 20px;">
+                <p style="font-size: 1rem; color: var(--ink-muted); line-height: 1.6; margin-bottom: 20px;">
                   Command attention with cinematic generative video. Learn how to direct camera movements, camera pans, and character consistency using Runway Gen-3, Kling AI, Luma Dream Machine, and modern motion typography.
                 </p>
 
-                <ul style="list-style: none; padding: 0; font-size: 0.88rem; color: var(--ink-primary); display: flex; flex-direction: column; gap: 10px;">
+                <ul style="list-style: none; padding: 0; font-size: 0.98rem; color: var(--ink-primary); display: flex; flex-direction: column; gap: 10px;">
                   <li>✓ Camera direction prompts (cinematic zooms, drone sweeps, match cuts)</li>
                   <li>✓ Creating viral vertical video reels (9:16) with AI voiceovers and captions</li>
                   <li>✓ Micro-interactions and animated SVG / Lottie motion design for websites</li>
@@ -581,7 +622,7 @@
                 </ul>
               </div>
 
-              <div style="margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--line-grid); font-family: var(--font-mono); font-size: 0.8rem; color: var(--accent-red); font-weight: 700;">
+              <div style="margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--line-grid); font-family: var(--font-mono); font-size: 1rem; color: var(--accent-red); font-weight: 700;">
                 Stack: Runway Gen-3 · Kling AI · Luma · CapCut Pro · SVG Micro-Motion
               </div>
             </div>
@@ -592,12 +633,12 @@
       </div>
     </section>
 
-    <!-- SECTION: 2D VECTOR ARCHITECTURE SCHEMATIC -->
-    <section style="padding: 64px 0; border-bottom: 1px solid var(--line-grid); background: var(--bg-surface);">
+    <!-- SECTION: 3D ARCHITECTURAL PIPELINE STAGE -->
+    <section style="padding: 64px 0; border-bottom: 1px solid var(--line-grid); background: var(--bg-surface);" data-st-03="20" data-st-mobile-resolution="10" data-st-spread="5" data-st-height="125px">
       <div class="container">
         
         <div class="section-header" style="max-width: 760px; margin-bottom: 36px;">
-          <span class="card-tag">THE 2D CREATIVE ARCHITECTURE</span>
+          <span class="card-tag">3D ARCHITECTURAL PIPELINE</span>
           <h2 style="font-family: var(--font-display); font-size: 2.2rem; font-weight: 700; margin: 12px 0;">
             The Prompt-to-Production Pipeline.
           </h2>
@@ -606,66 +647,104 @@
           </p>
         </div>
 
-        <div style="background-color: var(--bg-page); border: 1px solid var(--line-grid); border-radius: 14px; padding: 32px; overflow-x: auto;">
-          <svg viewBox="0 0 960 320" width="100%" height="auto" style="min-width: 720px; font-family: var(--font-mono);">
-            <!-- Definitions for glowing gradients & markers -->
-            <defs>
-              <linearGradient id="aiFlowGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-                <stop offset="0%" stop-color="#E52E2E" stop-opacity="0.8"/>
-                <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.9"/>
-                <stop offset="100%" stop-color="#E52E2E" stop-opacity="0.8"/>
-              </linearGradient>
-              <marker id="arrowRed" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-                <path d="M 0 0 L 10 5 L 0 10 z" fill="#E52E2E"/>
-              </marker>
-            </defs>
+        <div class="pipeline-3d-stage" aria-label="3D Prompt-to-Production Pipeline">
+          <div class="p3d-floor" aria-hidden="true"></div>
+          <div class="p3d-header-bar">
+            <span class="p3d-stage-tag">✦ Spatial Workflow Architecture</span>
+            <span class="p3d-stage-meta">04 STAGES · HOVER ANY NODE TO INSPECT</span>
+          </div>
 
-            <!-- Connecting animated flow lines -->
-            <path class="anim-dash" d="M 180 160 L 320 160" stroke="#E52E2E" stroke-width="2.5" marker-end="url(#arrowRed)"/>
-            <path class="anim-dash" d="M 460 160 L 600 160" stroke="#E52E2E" stroke-width="2.5" marker-end="url(#arrowRed)"/>
-            <path class="anim-dash" d="M 740 160 L 840 160" stroke="#E52E2E" stroke-width="2.5" marker-end="url(#arrowRed)"/>
+          <div class="p3d-flow">
+            <!-- Node 1: Client Brief -->
+            <div class="p3d-node">
+              <div class="p3d-orb" aria-hidden="true">
+                <svg viewBox="0 0 64 64" fill="none">
+                  <polygon points="32,8 54,20 32,32 10,20" fill="#2A5B4B" stroke="#8CE9CA" stroke-width="1.4"/>
+                  <polygon points="10,20 32,32 32,54 10,42" fill="#133329" stroke="#53B896" stroke-width="1.4"/>
+                  <polygon points="54,20 32,32 32,54 54,42" fill="#0B221B" stroke="#3C9174" stroke-width="1.4"/>
+                  <circle cx="32" cy="20" r="4" fill="#E7FF25"/>
+                </svg>
+              </div>
+              <div class="p3d-step">Stage 01</div>
+              <div class="p3d-title">Client Brief</div>
+              <div class="p3d-sub">Specs &amp; Wireframe</div>
+              <div class="p3d-pills">
+                <span class="p3d-pill is-accent">Strategic Intent</span>
+              </div>
+            </div>
 
-            <!-- Node 1: Client Brief & Vision -->
-            <g transform="translate(40, 90)">
-              <rect width="140" height="140" rx="12" fill="#141414" stroke="rgba(255,255,255,0.15)" stroke-width="1.5"/>
-              <circle cx="70" cy="45" r="22" fill="rgba(229,46,46,0.12)" stroke="#E52E2E" stroke-width="1.5"/>
-              <text x="70" y="50" font-size="16" fill="#FFF" text-anchor="middle" font-weight="bold">01</text>
-              <text x="70" y="92" font-size="12" fill="#FFF" font-weight="bold" text-anchor="middle">CLIENT BRIEF</text>
-              <text x="70" y="110" font-size="10" fill="#888" text-anchor="middle">Specs &amp; Wireframe</text>
-              <text x="70" y="124" font-size="9" fill="#E52E2E" text-anchor="middle">Strategic Intent</text>
-            </g>
+            <div class="p3d-beam" aria-hidden="true"></div>
 
-            <!-- Node 2: Multi-Model AI Engine -->
-            <g transform="translate(320, 70)">
-              <rect width="140" height="180" rx="14" fill="#141414" stroke="#E52E2E" stroke-width="2"/>
-              <circle class="anim-pulse" cx="70" cy="50" r="26" fill="rgba(229,46,46,0.2)" stroke="#E52E2E" stroke-width="2"/>
-              <text x="70" y="56" font-size="18" fill="#E52E2E" text-anchor="middle" font-weight="bold">AI</text>
-              <text x="70" y="102" font-size="12" fill="#FFF" font-weight="bold" text-anchor="middle">AI ENGINE</text>
-              <text x="70" y="122" font-size="9.5" fill="#AAA" text-anchor="middle">Claude Code · Cursor</text>
-              <text x="70" y="138" font-size="9.5" fill="#AAA" text-anchor="middle">Midjourney · v0</text>
-              <text x="70" y="154" font-size="9.5" fill="#AAA" text-anchor="middle">Runway Gen-3</text>
-            </g>
+            <!-- Node 2: AI Engine (Core Elevated 3D Monolith) -->
+            <div class="p3d-node is-core">
+              <div class="p3d-orb" aria-hidden="true">
+                <svg viewBox="0 0 72 72" fill="none">
+                  <g class="p3d-orb-spin" opacity="0.72">
+                    <ellipse cx="36" cy="36" rx="30" ry="12" stroke="#E7FF25" stroke-width="1.5" stroke-dasharray="6 5" transform="rotate(-24 36 36)"/>
+                  </g>
+                  <polygon points="36,10 56,28 36,62 16,28" fill="#0B6E50" stroke="#E7FF25" stroke-width="1.6"/>
+                  <polygon points="36,10 56,28 36,36" fill="#2ED39D" opacity="0.88"/>
+                  <polygon points="36,10 16,28 36,36" fill="#12996E"/>
+                  <polygon points="16,28 36,36 36,62" fill="#084C37"/>
+                  <circle cx="36" cy="32" r="4.5" fill="#E7FF25"/>
+                </svg>
+              </div>
+              <div class="p3d-step">Stage 02 · Core</div>
+              <div class="p3d-title">AI Engine</div>
+              <div class="p3d-sub">Multi-model orchestration</div>
+              <div class="p3d-pills">
+                <span class="p3d-pill is-accent">Claude Code · Cursor</span>
+                <span class="p3d-pill">Midjourney · v0</span>
+                <span class="p3d-pill">Runway Gen-3</span>
+              </div>
+            </div>
 
-            <!-- Node 3: Code & Asset Generation -->
-            <g transform="translate(600, 90)">
-              <rect width="140" height="140" rx="12" fill="#141414" stroke="rgba(255,255,255,0.15)" stroke-width="1.5"/>
-              <circle cx="70" cy="45" r="22" fill="rgba(229,46,46,0.12)" stroke="#E52E2E" stroke-width="1.5"/>
-              <text x="70" y="50" font-size="16" fill="#FFF" text-anchor="middle" font-weight="bold">03</text>
-              <text x="70" y="92" font-size="12" fill="#FFF" font-weight="bold" text-anchor="middle">ASSET CREATION</text>
-              <text x="70" y="110" font-size="10" fill="#888" text-anchor="middle">HTML/CSS/JS</text>
-              <text x="70" y="124" font-size="9" fill="#E52E2E" text-anchor="middle">SVGs &amp; 1080p Reels</text>
-            </g>
+            <div class="p3d-beam" aria-hidden="true"></div>
 
-            <!-- Node 4: Production Deployment -->
-            <g transform="translate(840, 90)">
-              <rect width="100" height="140" rx="12" fill="#141414" stroke="#10B981" stroke-width="2"/>
-              <circle cx="50" cy="45" r="22" fill="rgba(16,185,129,0.12)" stroke="#10B981" stroke-width="1.5"/>
-              <text x="50" y="52" font-size="14" fill="#10B981" text-anchor="middle">LIVE</text>
-              <text x="50" y="92" font-size="11" fill="#FFF" font-weight="bold" text-anchor="middle">LAUNCH</text>
-              <text x="50" y="110" font-size="9" fill="#10B981" text-anchor="middle">Custom Domain</text>
-              <text x="50" y="124" font-size="9" fill="#888" text-anchor="middle">Vercel / Netlify</text>
-            </g>
-          </svg>
+            <!-- Node 3: Asset Creation (Stacked 3D Glass Layers) -->
+            <div class="p3d-node">
+              <div class="p3d-orb" aria-hidden="true">
+                <svg viewBox="0 0 64 64" fill="none">
+                  <polygon points="32,26 54,37 32,48 10,37" fill="#0C2A21" stroke="#3C9174" stroke-width="1.3"/>
+                  <polygon points="32,18 54,29 32,40 10,29" fill="#164A39" stroke="#5DD4AC" stroke-width="1.3"/>
+                  <polygon points="32,10 54,21 32,32 10,21" fill="#28775C" stroke="#E7FF25" stroke-width="1.5"/>
+                  <path d="M24 21L32 25L40 21" stroke="#E7FF25" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div class="p3d-step">Stage 03</div>
+              <div class="p3d-title">Asset Creation</div>
+              <div class="p3d-sub">HTML / CSS / JS</div>
+              <div class="p3d-pills">
+                <span class="p3d-pill is-emerald">SVGs &amp; 1080p Reels</span>
+              </div>
+            </div>
+
+            <div class="p3d-beam" aria-hidden="true"></div>
+
+            <!-- Node 4: Launch (Luminous Live Signal Orb) -->
+            <div class="p3d-node is-live">
+              <div class="p3d-orb" aria-hidden="true">
+                <svg viewBox="0 0 64 64" fill="none">
+                  <defs>
+                    <radialGradient id="liveOrbGrad" cx="35%" cy="30%" r="68%">
+                      <stop offset="0%" stop-color="#D1FAE5"/>
+                      <stop offset="45%" stop-color="#10B981"/>
+                      <stop offset="100%" stop-color="#064E3B"/>
+                    </radialGradient>
+                  </defs>
+                  <circle cx="32" cy="32" r="22" stroke="#34D399" stroke-width="1.3" stroke-dasharray="4 4" opacity="0.7"/>
+                  <circle cx="32" cy="32" r="14" fill="url(#liveOrbGrad)"/>
+                  <path d="M26 32.5L30.2 36.5L38.5 27.5" stroke="#062119" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <div class="p3d-step">● Live</div>
+              <div class="p3d-title">Launch</div>
+              <div class="p3d-sub">Custom Domain</div>
+              <div class="p3d-pills">
+                <span class="p3d-pill is-emerald">Vercel / Netlify</span>
+              </div>
+            </div>
+          </div>
         </div>
 
       </div>
@@ -694,14 +773,14 @@
               <h3 style="font-family: var(--font-display); font-size: 1.45rem; font-weight: 700; margin: 10px 0;">
                 1-on-1 AI Workflow Audit
               </h3>
-              <p style="font-size: 0.88rem; color: var(--ink-muted); line-height: 1.5; margin-bottom: 20px;">
+              <p style="font-size: 0.98rem; color: var(--ink-muted); line-height: 1.5; margin-bottom: 20px;">
                 For designers, developers, and agency owners who want to overhaul their current setup and integrate AI tools into their live client projects.
               </p>
 
               <div style="font-family: var(--font-display); font-size: 2.4rem; font-weight: 800; margin-bottom: 6px;">
                 ₦45,000 <span style="font-size: 1rem; color: var(--ink-muted); font-weight: 400;">/ $55 USD</span>
               </div>
-              <span style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--accent-red); font-weight: 700; display: block; margin-bottom: 20px;">
+              <span style="font-family: var(--font-mono); font-size: 0.96rem; color: var(--accent-red); font-weight: 700; display: block; margin-bottom: 20px;">
                 SINGLE 90-MINUTE DEEP DIVE SESSION
               </span>
 
@@ -723,7 +802,7 @@
 
           <!-- TIER 02: 4-WEEK SPRINT (FEATURED) -->
           <div class="pricing-card-creative featured">
-            <div style="position: absolute; top: -12px; right: 24px; background: var(--accent-red); color: #fff; font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700; padding: 4px 12px; border-radius: 9999px; text-transform: uppercase;">
+            <div style="position: absolute; top: -12px; right: 24px; background: #E7FF25; color: #141414; font-family: var(--font-mono); font-size: 0.85rem; font-weight: 700; padding: 4px 12px; border-radius: 9999px; text-transform: uppercase;">
               MOST POPULAR
             </div>
 
@@ -732,14 +811,14 @@
               <h3 style="font-family: var(--font-display); font-size: 1.45rem; font-weight: 700; margin: 10px 0;">
                 AI Web &amp; Design Sprint
               </h3>
-              <p style="font-size: 0.88rem; color: var(--ink-muted); line-height: 1.5; margin-bottom: 20px;">
+              <p style="font-size: 0.98rem; color: var(--ink-muted); line-height: 1.5; margin-bottom: 20px;">
                 Go from beginner to building production-ready websites and high-end visual identities with AI pair-programming tools.
               </p>
 
               <div style="font-family: var(--font-display); font-size: 2.4rem; font-weight: 800; color: var(--accent-red); margin-bottom: 6px;">
                 ₦150,000 <span style="font-size: 1rem; color: var(--ink-muted); font-weight: 400;">/ $175 USD</span>
               </div>
-              <span style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--ink-primary); font-weight: 700; display: block; margin-bottom: 20px;">
+              <span style="font-family: var(--font-mono); font-size: 0.96rem; color: var(--ink-primary); font-weight: 700; display: block; margin-bottom: 20px;">
                 4 WEEKS · LIVE COACHING + DAILY WHATSAPP
               </span>
 
@@ -767,14 +846,14 @@
               <h3 style="font-family: var(--font-display); font-size: 1.45rem; font-weight: 700; margin: 10px 0;">
                 Full Creative Suite Pro
               </h3>
-              <p style="font-size: 0.88rem; color: var(--ink-muted); line-height: 1.5; margin-bottom: 20px;">
+              <p style="font-size: 0.98rem; color: var(--ink-muted); line-height: 1.5; margin-bottom: 20px;">
                 Complete mastery of Web, App, Graphics and Motion video. Graduate as a high-income creative technologist ready to command international rates.
               </p>
 
               <div style="font-family: var(--font-display); font-size: 2.4rem; font-weight: 800; margin-bottom: 6px;">
                 ₦280,000 <span style="font-size: 1rem; color: var(--ink-muted); font-weight: 400;">/ $320 USD</span>
               </div>
-              <span style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--accent-red); font-weight: 700; display: block; margin-bottom: 20px;">
+              <span style="font-family: var(--font-mono); font-size: 0.96rem; color: var(--accent-red); font-weight: 700; display: block; margin-bottom: 20px;">
                 8 WEEKS · ALL 4 CREATIVE MODULES
               </span>
 
@@ -883,54 +962,66 @@
   </main>
 
   <!-- Global Footer -->
-  <footer class="site-footer">
+  <footer class="site-footer" id="terminal" data-st-01="reveal" data-st-y="110" data-st-opacity="0.35">
     <div class="container">
-      <div class="footer-grid">
+      <div class="ft-columns">
         <div>
-          <h2 class="footer-heading">
-            Let's build<br>something <em>worth</em><br>remembering.
-          </h2>
+          <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px;">
+            <span style="width: 38px; height: 38px; border-radius: 9999px; background: rgba(255,255,255,0.08); display: inline-flex; align-items: center; justify-content: center;">
+              <svg width="20" height="20" viewBox="0 0 48 48" fill="none"><path d="M10 34L17.5 14L24 27L30.5 14L38 34" stroke="#F9F9F9" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="12" r="3" fill="#E7FF25"/></svg>
+            </span>
+            <span style="font-family: var(--font-display); font-size: 1.05rem; font-weight: 500;">Alfred E. Williams</span>
+          </div>
+          <div class="ft-brand-tag">
+            Web Architect · Corporate AI Trainer<br>
+            © 2026 · Lagos, Nigeria / Worldwide
+          </div>
         </div>
-        <div class="footer-contacts">
-          <button class="contact-row-btn" data-copy-email="officialwilliamsae@gmail.com" aria-label="Copy email address to clipboard">
-            <span style="display: flex; align-items: center; gap: 12px;">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M4 4l8 8 8-8"/></svg>
-              <span style="font-weight: 500;">officialwilliamsae@gmail.com</span>
-            </span>
-            <span style="font-size: 0.72rem; color: var(--accent-red); text-transform: uppercase; font-weight: 700; letter-spacing: 0.08em;">Click to Copy</span>
+        <div>
+          <div class="ft-col-label">Navigate</div>
+          <ul class="ft-links">
+            <li><a href="works.html">Works</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="brands.html">Brands</a></li>
+            <li><a href="training.html">Training</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+            <li><a href="blog.html">Blog &amp; Essays</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="ft-col-label">Connect</div>
+          <ul class="ft-links">
+            <li><a href="https://linkedin.com/in/williams-e-alfred/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+            <li><a href="https://www.instagram.com/officialwilliamsae/" target="_blank" rel="noopener">Instagram ↗</a></li>
+            <li><a href="https://wa.me/2348176939974" target="_blank" rel="noopener">WhatsApp ↗</a></li>
+            <li><a href="https://twol101.wordpress.com/" target="_blank" rel="noopener">TWOL Journal ↗</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="ft-col-label">Contact</div>
+          <button type="button" class="ft-contact-email" data-copy-email="officialwilliamsae@gmail.com" aria-label="Copy email address">
+            <span>officialwilliamsae@gmail.com</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" opacity="0.6"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
           </button>
-
-          <a href="tel:+2348176939974" class="contact-row-btn">
-            <span style="display: flex; align-items: center; gap: 12px;">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.8 19.8 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.8 19.8 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.13.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0122 16.92z"/></svg>
-              <span>+234 817 693 9974</span>
-            </span>
-            <span style="font-size: 0.72rem; color: #9CA3AF;">Call Direct</span>
-          </a>
-
-          <a href="https://linkedin.com/in/williams-e-alfred/" target="_blank" rel="noopener" class="contact-row-btn">
-            <span style="display: flex; align-items: center; gap: 12px;">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-              <span>linkedin.com/in/williams-e-alfred</span>
-            </span>
-            <span style="font-size: 0.72rem; color: #9CA3AF;">Connect ↗</span>
-          </a>
+          <a href="tel:+2348176939974" class="ft-contact-phone">+234 817 693 9974</a>
+          <a href="contact.html#book-call" class="btn btn-lime btn-sm">Schedule a Strategy Call →</a>
         </div>
       </div>
-      <div class="monumental-wordmark" aria-hidden="true">WILLIAMS.</div>
-      
       <div class="footer-sub-bar">
-        <span>© 2026 Alfred E. Williams. All rights reserved.</span>
         <span>
           <a href="privacy.html" class="footer-legal-link">Privacy Policy</a>
-          <span style="opacity: 0.3; margin: 0 8px;">/</span>
+          <span style="opacity: 0.35; margin: 0 10px;">·</span>
           <a href="terms.html" class="footer-legal-link">Terms of Usage</a>
         </span>
-        <span>Lagos, Nigeria · Operating Across London, New York &amp; Tokyo</span>
+        <button type="button" class="ft-back-top">Back to top ↑</button>
       </div>
+      <div class="monumental-wordmark" data-word="williams." aria-hidden="true">williams.</div>
     </div>
   </footer>
 
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.14/dist/ScrollTrigger.min.js"></script>
   <script src="js/components.js"></script>
   <script>
     function toggleFaq(header) {

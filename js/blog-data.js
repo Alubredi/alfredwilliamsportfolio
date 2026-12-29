@@ -12,7 +12,7 @@ window.blogArticles = [
     categoryKey: 'web',
     date: 'October 14, 2026',
     readTime: '9 min read',
-    image: 'assets/blog-web-clarity.jpg',
+    image: 'assets/photos/web-architecture.jpg',
     excerpt: 'In bandwidth-constrained digital economies where 82% of users access the web over mobile cellular connections, multi-megabyte JavaScript bundles are not merely an engineering nuisance—they are an economic tax. A rigorous defense of foundational standards.',
     tags: ['Web Performance', 'Vanilla JavaScript', 'Bandwidth Optimization', 'Lagos Tech Ecosystem', 'Core Web Vitals'],
     takeaways: [
@@ -57,7 +57,7 @@ window.blogArticles = [
     categoryKey: 'macro',
     date: 'October 08, 2026',
     readTime: '11 min read',
-    image: 'assets/blog-macro-volatility.jpg',
+    image: 'assets/photos/enterprise-data.jpg',
     excerpt: 'The Central Bank of Nigeria’s monetary reforms are routinely sensationalized. An empirical examination of foreign exchange liquidity, sovereign debt-to-revenue ratios, and how data humanization drives boardroom capital decisions.',
     tags: ['Central Bank of Nigeria', 'NAFEM', 'Forex Liquidity', 'Debt Servicing', 'Renalytica Research'],
     takeaways: [
@@ -95,7 +95,7 @@ window.blogArticles = [
     categoryKey: 'criticism',
     date: 'September 28, 2026',
     readTime: '10 min read',
-    image: 'assets/blog-theatre-criticism.jpg',
+    image: 'assets/photos/theatre-culture.jpg',
     excerpt: 'A critical inquiry into the premier stage production of Prof. Christopher Anyokwu’s drama at the University of Lagos Arts Theatre. Examining existential displacement, the politics of diaspora, and the renewal of postcolonial tragic drama.',
     tags: ['African Drama', 'Theatrical Criticism', 'Christopher Anyokwu', 'Unilag Arts Theatre', 'Literary Analysis'],
     takeaways: [
@@ -133,7 +133,7 @@ window.blogArticles = [
     categoryKey: 'pedagogy',
     date: 'September 19, 2026',
     readTime: '12 min read',
-    image: 'assets/blog-admissions-rhetoric.jpg',
+    image: 'assets/photos/visa-admissions.jpg',
     excerpt: 'University personal statements are frequently ruined by performative modesty or fabricated trauma. An analytical dissection of persuasive rhetoric, intellectual agency, and why 90%+ acceptance rates are built on narrative clarity.',
     tags: ['Admissions Strategy', 'Statement of Purpose', 'Rhetorical Analysis', 'Ivy League', 'Scholarship Essays'],
     takeaways: [
@@ -177,7 +177,7 @@ window.blogArticles = [
     categoryKey: 'strategy',
     date: 'September 11, 2026',
     readTime: '8 min read',
-    image: 'assets/blog-repurposing-engine.jpg',
+    image: 'assets/photos/digital-growth.jpg',
     excerpt: 'Producing high-value research is grueling; allowing it to evaporate after a single publication is wasteful. How Renalytica systematizes one 3,000-word macroeconomic paper into 8 platform-native distribution formats.',
     tags: ['Content Architecture', '1-to-8 Engine', 'Media Syndication', 'LinkedIn Strategy', 'Renalytica'],
     takeaways: [
@@ -227,7 +227,7 @@ window.blogArticles = [
     categoryKey: 'sme',
     date: 'August 30, 2026',
     readTime: '13 min read',
-    image: 'assets/blog-lagos-sme-study.jpg',
+    image: 'assets/photos/lagos-fieldwork.jpg',
     excerpt: 'Empirical lessons from surveying 551 small and medium enterprises across 9 commercial corridors in Lagos. Uncovering why generic Silicon Valley SaaS fails African traders and what real operational resilience looks like.',
     tags: ['Field Research', 'Lagos Commerce', 'SME Bottlenecks', 'Alternative Energy', 'Informal Economy'],
     takeaways: [
@@ -270,7 +270,7 @@ window.blogArticles = [
     categoryKey: 'criticism',
     date: 'August 18, 2026',
     readTime: '10 min read',
-    image: 'assets/illust-editorial-writing.png',
+    image: 'assets/photos/editorial-writing.jpg',
     excerpt: 'An intellectual retrospective on the final Farafina Creative Writing Workshop. Analyzing the pedagogical discipline of sentence construction, dismantling colonial mimicry, and the ethics of African storytelling.',
     tags: ['Chimamanda Adichie', 'Farafina Workshop', 'Literary Craft', 'Creative Writing', 'African Literature'],
     takeaways: [
@@ -310,7 +310,7 @@ window.blogArticles = [
     categoryKey: 'sme',
     date: 'August 05, 2026',
     readTime: '9 min read',
-    image: 'assets/illust-ecommerce-storefront.png',
+    image: 'assets/photos/ecommerce-store.jpg',
     excerpt: 'Examining the cultural and behavioral drivers behind AXiA Active’s growth. How performance activewear evolved from Western gym attire into an everyday status uniform for Lagos’s creative and professional vanguard.',
     tags: ['E-Commerce', 'AXiA Active', 'Consumer Psychology', 'Athleisure', 'Brand Positioning'],
     takeaways: [
@@ -347,7 +347,7 @@ window.blogArticles = [
     categoryKey: 'strategy',
     date: 'July 22, 2026',
     readTime: '11 min read',
-    image: 'assets/illust-enterprise-data-suite.png',
+    image: 'assets/photos/enterprise-data.jpg',
     excerpt: 'Bureaucratic jargon obscures human suffering and paralyzes policy execution. Reflections from editing the landmark Presidential Committee on North-East Initiative (PCNI) post-conflict blueprint for the Nigerian Presidency.',
     tags: ['Policy Editing', 'PCNI Presidential Report', 'Public Governance', 'Clarity of Prose', 'Humanitarian Strategy'],
     takeaways: [
@@ -393,7 +393,7 @@ window.blogArticles = [
     categoryKey: 'pedagogy',
     date: 'July 10, 2026',
     readTime: '10 min read',
-    image: 'assets/illust-education-ai-suite.png',
+    image: 'assets/photos/ielts-prep.jpg',
     excerpt: 'The US Embassy F-1 visa interview is an extreme exercise in oral rhetoric under severe time pressure. Deconstructing Section 214(b) immigrant intent presumptions and why composure, not memorization, secures the approval stamp.',
     tags: ['F-1 Visa', 'US Embassy Interview', 'Consular Strategy', 'Section 214(b)', 'Persuasive Coaching'],
     takeaways: [
@@ -436,7 +436,7 @@ window.blogArticles = [
     categoryKey: 'web',
     date: 'June 25, 2026',
     readTime: '9 min read',
-    image: 'assets/illust-creator-desk-workspace.png',
+    image: 'assets/photos/creator-desk.jpg',
     excerpt: 'Educational apps often mistake trivial point-scoring for genuine cognitive retention. Analyzing the design decisions behind 9jaProQuiz and the IELTS Speaking Assessment Tool to engineer real learning outcomes.',
     tags: ['EdTech', '9jaProQuiz', 'Cognitive Science', 'Active Recall', 'Interactive Design'],
     takeaways: [
@@ -477,7 +477,7 @@ window.blogArticles = [
     categoryKey: 'web',
     date: 'June 12, 2026',
     readTime: '10 min read',
-    image: 'assets/illust-sprint-mvp.png',
+    image: 'assets/photos/web-mvp.jpg',
     excerpt: 'As generative AI saturates the internet with identical, bubbly, purple-gradient SaaS templates, an architectural counter-revolution has begun. Celebrating visible hairline grids, monospaced metadata, and typographical rigor.',
     tags: ['Design Systems', 'Mijo Bello', 'Structural Brutalism', 'Typography', 'Space Grotesk', 'Fraunces'],
     takeaways: [

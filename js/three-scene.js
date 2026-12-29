@@ -182,7 +182,7 @@
     renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
 
     const textureLoader = new THREE.TextureLoader();
-    let currentPhoto = 'assets/alfred-photo-home.jpg';
+    let currentPhoto = 'assets/alfred-portrait-studio.jpg';
 
     // Plane mesh with subtle curved geometry for spatial depth
     const geometry = new THREE.PlaneGeometry(1.6, 2.0, 32, 32);
@@ -244,7 +244,7 @@
     if (switchBtn) {
       switchBtn.addEventListener('click', () => {
         const isOriginal = currentPhoto.includes('alfred-photo-home.jpg');
-        currentPhoto = isOriginal ? 'assets/alfred-3d-portrait.jpg' : 'assets/alfred-photo-home.jpg';
+        currentPhoto = isOriginal ? 'assets/alfred-portrait-studio.jpg' : 'assets/alfred-portrait-studio.jpg';
 
         textureLoader.load(currentPhoto, tex => {
           tex.colorSpace = THREE.SRGBColorSpace;
