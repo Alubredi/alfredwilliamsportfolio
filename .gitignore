@@ -16,3 +16,6 @@ Screenshot*.png
 Screenshot*.jpg
 *.mp4
 
+# Cloudflare CLI local cache
+.cloudflare/
+
