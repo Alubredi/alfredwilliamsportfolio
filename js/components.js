@@ -777,11 +777,11 @@
         }
       });
 
-      // 4. Subtle parallax float on hero fanning cards & founder portrait
-      const fanStrip = document.querySelector('.hero-fan-strip');
-      if (fanStrip) {
-        gsap.to(fanStrip, {
-          y: -38,
+      // 4. Subtle parallax float on hero conveyor wrapper & founder portrait
+      const fanWrap = document.querySelector('.hero-fan-wrap');
+      if (fanWrap) {
+        gsap.to(fanWrap, {
+          y: -34,
           ease: 'none',
           scrollTrigger: {
             trigger: '.atlas-hero',
@@ -1402,6 +1402,134 @@
   }
 
   // --------------------------------------------------------------------------
+  // 8B. ATLAS-STYLE CONTINUOUS FLOWING HERO PROJECT CAROUSEL
+  // --------------------------------------------------------------------------
+  function initHeroCardFlow() {
+    const strip = document.querySelector('.hero-fan-strip');
+    if (!strip || prefersReduced()) return;
+    const cards = Array.from(strip.querySelectorAll('.hero-fan-card'));
+    const N = cards.length;
+    if (N < 3) return;
+    const faces = cards.map(c => c.querySelector('.hero-fan-face'));
+    const mobileMQ = window.matchMedia('(max-width: 640px)');
+    const centerIndex = 3.5; // Focal cluster starts across Renalytica & Kismet Global
+
+    let cardW = cards[0].offsetWidth || 220;
+    let gap = mobileMQ.matches ? 10 : 14;
+    let stepPx = cardW + gap;
+
+    const measure = () => {
+      cardW = cards[0].offsetWidth || (mobileMQ.matches ? 170 : 220);
+      gap = mobileMQ.matches ? 10 : 14;
+      stepPx = cardW + gap;
+    };
+
+    let offset = 0;
+    let speedFactor = 1;
+    let targetSpeedFactor = 1;
+    let scrollBoost = 0;
+    let lastTime = 0;
+    let lastScrollY = window.scrollY;
+    let lastScrollT = performance.now();
+    let touchLastX = null;
+    let visible = true;
+    let rafId = 0;
+
+    const layout = () => {
+      for (let i = 0; i < N; i++) {
+        let pos = ((i - centerIndex - offset) % N + N) % N;
+        if (pos >= N / 2) pos -= N;
+        const x = pos * stepPx;
+        const sy = 0.74 + 0.26 * Math.exp(-0.22 * pos * pos);
+        const y = (1 - sy) * 18;
+        const card = cards[i];
+        card.style.transform = `translate3d(${x.toFixed(2)}px, ${y.toFixed(2)}px, 0) scaleY(${sy.toFixed(4)})`;
+        card.style.zIndex = String(100 - Math.round(Math.abs(pos) * 10));
+        if (faces[i]) {
+          faces[i].style.transform = `scaleY(${(1 / sy).toFixed(4)})`;
+        }
+      }
+    };
+
+    const tick = (now) => {
+      rafId = 0;
+      if (!visible || document.hidden) { lastTime = 0; return; }
+      const dt = lastTime ? Math.min(0.05, (now - lastTime) / 1000) : 0;
+      lastTime = now;
+
+      speedFactor += (targetSpeedFactor - speedFactor) * Math.min(1, 5 * dt);
+      scrollBoost *= Math.pow(0.04, dt);
+      if (Math.abs(scrollBoost) < 0.002) scrollBoost = 0;
+
+      const baseSpeed = mobileMQ.matches ? 0.28 : 0.38; // slots / sec (~2.6s per card desktop)
+      offset += (baseSpeed * speedFactor + scrollBoost) * dt;
+      layout();
+      rafId = requestAnimationFrame(tick);
+    };
+
+    const startLoop = () => {
+      if (!rafId && visible && !document.hidden) {
+        rafId = requestAnimationFrame(tick);
+      }
+    };
+
+    // Initial synchronous placement so there is zero flash at (0,0)
+    measure();
+    layout();
+    startLoop();
+
+    // Smooth hover slowdown (matches Atlas ~20% pace on pointer hover)
+    strip.addEventListener('pointerenter', () => { targetSpeedFactor = 0.18; startLoop(); });
+    strip.addEventListener('pointerleave', () => { targetSpeedFactor = 1; startLoop(); });
+
+    // Organic scroll-velocity impulse
+    window.addEventListener('scroll', () => {
+      const now = performance.now();
+      const y = window.scrollY;
+      const v = (y - lastScrollY) / Math.max(8, now - lastScrollT);
+      lastScrollY = y;
+      lastScrollT = now;
+      scrollBoost = Math.max(-1.4, Math.min(2.4, scrollBoost + v * 0.22));
+      startLoop();
+    }, { passive: true });
+
+    // Mobile touch-swipe glide
+    strip.addEventListener('touchstart', (e) => {
+      touchLastX = e.touches[0].clientX;
+    }, { passive: true });
+    strip.addEventListener('touchmove', (e) => {
+      if (touchLastX === null) return;
+      const x = e.touches[0].clientX;
+      const dx = touchLastX - x;
+      touchLastX = x;
+      if (stepPx > 0) {
+        offset += dx / stepPx;
+        scrollBoost = Math.max(-1.8, Math.min(2.4, scrollBoost + (dx / stepPx) * 4));
+        layout();
+      }
+      startLoop();
+    }, { passive: true });
+    strip.addEventListener('touchend', () => { touchLastX = null; }, { passive: true });
+
+    if (window.ResizeObserver) {
+      new ResizeObserver(() => { measure(); layout(); }).observe(strip);
+    } else {
+      window.addEventListener('resize', () => { measure(); layout(); }, { passive: true });
+    }
+    mobileMQ.addEventListener('change', () => { measure(); layout(); });
+
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(([entry]) => {
+        visible = entry.isIntersecting;
+        if (visible) startLoop();
+      }, { threshold: 0 }).observe(strip);
+    }
+    document.addEventListener('visibilitychange', () => {
+      if (!document.hidden) startLoop();
+    });
+  }
+
+  // --------------------------------------------------------------------------
   // 13. BOOTSTRAP
   // --------------------------------------------------------------------------
   const boot = () => {
@@ -1412,6 +1540,7 @@
     initCopyEmail();
     initPageTransitions();
     initHeroRotator();
+    initHeroCardFlow();
     initTestimonialSpotlights();
     initScrollChoreography();
     initDotMatrixFooter();
