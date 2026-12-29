@@ -2,7 +2,7 @@
 **Content & Social Media Marketer | Digital Systems & Growth Engineer**  
 Lagos, Nigeria · Available Full-Time (In-Person / Hybrid / Remote)  
 **Phone:** [+234 817 693 9974](tel:+2348176939974) · **Email:** [officialwilliamsae@gmail.com](mailto:officialwilliamsae@gmail.com)  
-**LinkedIn:** [linkedin.com/in/williams-e-alfred](https://www.linkedin.com/in/williams-e-alfred/) · **Portfolio:** [alfredwilliams.netlify.app](https://alfredwilliams.netlify.app/)  
+**LinkedIn:** [linkedin.com/in/williams-e-alfred](https://www.linkedin.com/in/williams-e-alfred/) · **Portfolio:** [alfredwilliamsportfolio.pages.dev](https://alfredwilliamsportfolio.pages.dev/)  
 **Address:** 9, Azu Odita Street, Atlantic View Estate, New Road Bus Stop, Lekki, Lagos  
 
 ---
@@ -90,7 +90,7 @@ Proven track record of turning complex, technical concepts into warm, engaging, 
 
 ### In-House Education & Business Development Consultant
 **Gresfor International Services** ([gresfor.com](https://gresfor.com)) · Ikorodu, Lagos, Nigeria  
-*06/2022 – Present*  
+*2018 – 2024*  
 *Leading educational consulting, standardized testing preparation, and international study agency.*
 
 * **Academic Operations Leadership:** Oversee the operational and academic administration of the company's tutorial centers across Lagos State and surrounding regional branches.
@@ -193,7 +193,7 @@ Proven track record of turning complex, technical concepts into warm, engaging, 
 
 ## PORTFOLIO OF VERIFIED LIVE PROJECTS
 
-All builds, live systems, and content ecosystems are accessible via **[alfredwilliams.netlify.app](https://alfredwilliams.netlify.app/)**:
+All builds, live systems, and content ecosystems are accessible via **[alfredwilliamsportfolio.pages.dev](https://alfredwilliamsportfolio.pages.dev/)**:
 
 1. **Renalytica Enterprise Lab & Social Ecosystem:** [renalytica.com](https://renalytica.com)  
    *Full-stack web architecture (front & back-end), content strategy, data-to-storytelling framework, LinkedIn, Instagram, and X channels.*
@@ -209,7 +209,7 @@ All builds, live systems, and content ecosystems are accessible via **[alfredwil
    *Modern, responsive health information platform with accessible patient-facing navigation.*
 7. **9jaProQuiz Interactive Learning Web App:** [9japroquiz.netlify.app](https://9japroquiz.netlify.app)  
    *Dynamic quiz and cognitive evaluation web application featuring real-time score tracking.*
-8. **Alfred Williams Personal Portfolio:** [alfredwilliams.netlify.app](https://alfredwilliams.netlify.app/)  
+8. **Alfred Williams Personal Portfolio:** [alfredwilliamsportfolio.pages.dev](https://alfredwilliamsportfolio.pages.dev/)  
    *Central hub showcasing live builds, writing samples, client case studies, and brand strategies.*
 
 ---
